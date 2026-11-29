@@ -426,9 +426,9 @@
       <img src="/assets/qr.svg" width="148" height="148" alt="{{ c.contact.qr_alt }}">
       <figcaption>{{ c.contact.qr_label }}<br><span dir="ltr">{{ site.base_url | replace('https://','') }}</span></figcaption>
     </figure>
-    <form class="contact-form" id="contact-form" name="contact" method="POST" action="{{ c.path }}" data-netlify="true" netlify-honeypot="bot-field" data-sending="{{ c.contact.form.sending }}" data-ok="{{ c.contact.form.ok }}" data-error="{{ c.contact.form.error }}">
+    <form class="contact-form" id="contact-form" name="contact-{{ c.lang }}" method="POST" action="{{ c.path }}" data-netlify="true" netlify-honeypot="bot-field" data-sending="{{ c.contact.form.sending }}" data-ok="{{ c.contact.form.ok }}" data-error="{{ c.contact.form.error }}">
       <h3 class="form-title">{{ c.contact.form.title }}</h3>
-      <input type="hidden" name="form-name" value="contact">
+      <input type="hidden" name="form-name" value="contact-{{ c.lang }}">
       <input type="hidden" name="page" value="{{ c.lang }}">
       <p class="hp"><label>{{ c.contact.form.hp }} <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
       <p class="field"><label for="f-name">{{ c.contact.form.name }}</label><input id="f-name" name="name" type="text" autocomplete="name" required maxlength="120"></p>
