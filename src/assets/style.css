@@ -301,11 +301,29 @@ abbr{text-decoration:none}
 .nf ul{display:flex;flex-wrap:wrap;gap:1.5rem;justify-content:center;margin-block-start:1.5rem}
 
 /* ---------- Responsive ---------- */
+/* Compétences par domaine, avec repère du lieu d'usage */
+.skill-legend{display:flex;flex-wrap:wrap;gap:.5rem .7rem;margin:0 0 1.8rem;padding:0;list-style:none}
+.skill-legend a{display:inline-flex;align-items:center;gap:.45rem;padding:.4rem .8rem;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--text);text-decoration:none;font-size:.9rem}
+.skill-legend a:hover{border-color:var(--accent)}
+.skill-legend a span:not(.mk){color:var(--muted)}
+.skill-domains{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:1.1rem}
+.skill-domain{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:1.2rem 1.25rem 1.3rem}
+.skill-domain h3{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:1.05rem;font-weight:600;margin:0 0 .9rem}
+.skill-count{font-size:.8rem;font-weight:600;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:.05rem .55rem}
+.chips-marked li{display:inline-flex;align-items:center;gap:.45rem}
+.mk{display:inline-block;flex:none;width:.62rem;height:.62rem}
+.mk-prod{background:var(--accent);border-radius:50%}
+.mk-comp{background:var(--ornament);transform:rotate(45deg);width:.55rem;height:.55rem}
+.mk-lab{background:#B5523B;border-radius:2px}
+.mk-cours{border:2px solid var(--muted);border-radius:50%;box-sizing:border-box}
+:root[data-theme="dark"] .mk-lab{background:#E08A72}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .mk-lab{background:#E08A72}}
+
 /* Bandeau des organisations, logos des certificats */
 .logo-band{padding-block:clamp(2.2rem,5vw,3.2rem);border-block-end:1px solid var(--line)}
 .logo-band-title{font-size:clamp(1.3rem,2.4vw,1.6rem);margin:0 0 .3rem}
 .logo-band-intro{color:var(--muted);margin:0 0 1.4rem}
-.logo-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:.8rem}
+.logo-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,170px),1fr));gap:.9rem}
 .logo-list a{display:flex;flex-direction:column;gap:.25rem;height:100%;padding:.75rem;border:1px solid var(--line);border-radius:14px;background:var(--surface);color:var(--text);text-decoration:none;transition:border-color .2s,transform .2s}
 .logo-list a:hover{border-color:var(--accent);transform:translateY(-2px)}
 .logo-tile{display:flex;align-items:center;justify-content:center;height:72px;margin-block-end:.35rem;background:#fff;border-radius:10px;padding:.5rem .7rem}

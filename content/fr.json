@@ -35,7 +35,7 @@
     "copy_fail": "Copie impossible, l'adresse est affichée à côté.",
     "suggest_dismiss": "Fermer",
     "details_more": "Lire l'étude de cas complète",
-    "updated": "Dernière mise à jour : 27 novembre 2026",
+    "updated": "Dernière mise à jour : 29 novembre 2026",
     "source": "Code source du site",
     "back_top": "Revenir en haut",
     "new_tab": "(nouvel onglet)",
@@ -245,72 +245,7 @@
   },
   "skills": {
     "title": "Compétences",
-    "intro": "Classées selon l'endroit où je m'en suis réellement servi, plutôt qu'avec des jauges.",
-    "groups": [
-      {
-        "title": "Utilisé en production",
-        "note": "stage Smartovate",
-        "items": [
-          "Python",
-          "FastAPI",
-          "Microsoft AutoGen",
-          "Azure OpenAI (GPT-4o)",
-          "Azure Container Apps",
-          "Container Registry",
-          "Cosmos DB",
-          "Managed Redis",
-          "Log Analytics",
-          "Docker",
-          "pytest / pytest-cov",
-          "Git / GitHub",
-          "Jira, méthode Agile"
-        ]
-      },
-      {
-        "title": "Utilisé en compétition",
-        "note": "NASA Space Apps 2026",
-        "items": [
-          "React",
-          "Vite",
-          "JavaScript",
-          "Vercel",
-          "API Gemini",
-          "ESP32",
-          "Web Serial"
-        ]
-      },
-      {
-        "title": "Pratiqué en laboratoire",
-        "note": "stage Promopharm",
-        "items": [
-          "HPLC",
-          "CPG (GC)",
-          "CCM (TLC)",
-          "Spectrophotométrie UV-Vis",
-          "Karl Fischer",
-          "Dissolution",
-          "BPF (GMP)",
-          "Pharmacopée Européenne",
-          "ICH Q1A(R2)",
-          "ALCOA+",
-          "OOS / OOT"
-        ]
-      },
-      {
-        "title": "Projets et cours",
-        "note": "SUPTECH-SANTÉ",
-        "items": [
-          "C",
-          "C++",
-          "SQL",
-          "Machine learning",
-          "MATLAB",
-          "Arduino",
-          "SolidWorks",
-          "Streamlit"
-        ]
-      }
-    ],
+    "intro": "Classées par domaine. Le repère indique où je m'en suis réellement servi, plutôt qu'une jauge.",
     "languages_title": "Langues",
     "languages": [
       {
@@ -324,6 +259,217 @@
       {
         "name": "Anglais",
         "level": "courant"
+      }
+    ],
+    "legend_title": "Repères",
+    "used": "utilisé en",
+    "legend": [
+      {
+        "key": "prod",
+        "label": "Production",
+        "note": "stage Smartovate",
+        "href": "#smartovate"
+      },
+      {
+        "key": "comp",
+        "label": "Compétition",
+        "note": "NASA Space Apps 2026",
+        "href": "#nasa"
+      },
+      {
+        "key": "lab",
+        "label": "Laboratoire",
+        "note": "stage Promopharm",
+        "href": "#promopharm"
+      },
+      {
+        "key": "cours",
+        "label": "Projets et cours",
+        "note": "SUPTECH SANTÉ",
+        "href": "#background"
+      }
+    ],
+    "domains": [
+      {
+        "title": "IA et données",
+        "items": [
+          {
+            "name": "Python",
+            "where": "prod"
+          },
+          {
+            "name": "Azure OpenAI (GPT-4o)",
+            "where": "prod"
+          },
+          {
+            "name": "Microsoft AutoGen",
+            "where": "prod"
+          },
+          {
+            "name": "API Gemini",
+            "where": "comp"
+          },
+          {
+            "name": "Machine learning",
+            "where": "cours"
+          },
+          {
+            "name": "SQL",
+            "where": "cours"
+          },
+          {
+            "name": "Streamlit",
+            "where": "cours"
+          }
+        ]
+      },
+      {
+        "title": "Cloud et DevOps",
+        "items": [
+          {
+            "name": "Azure Container Apps",
+            "where": "prod"
+          },
+          {
+            "name": "Container Registry",
+            "where": "prod"
+          },
+          {
+            "name": "Cosmos DB",
+            "where": "prod"
+          },
+          {
+            "name": "Managed Redis",
+            "where": "prod"
+          },
+          {
+            "name": "Log Analytics",
+            "where": "prod"
+          },
+          {
+            "name": "Docker",
+            "where": "prod"
+          },
+          {
+            "name": "Vercel",
+            "where": "comp"
+          }
+        ]
+      },
+      {
+        "title": "Développement logiciel",
+        "items": [
+          {
+            "name": "FastAPI",
+            "where": "prod"
+          },
+          {
+            "name": "pytest / pytest-cov",
+            "where": "prod"
+          },
+          {
+            "name": "Git / GitHub",
+            "where": "prod"
+          },
+          {
+            "name": "Jira, méthode Agile",
+            "where": "prod"
+          },
+          {
+            "name": "React",
+            "where": "comp"
+          },
+          {
+            "name": "Vite",
+            "where": "comp"
+          },
+          {
+            "name": "JavaScript",
+            "where": "comp"
+          },
+          {
+            "name": "C",
+            "where": "cours"
+          },
+          {
+            "name": "C++",
+            "where": "cours"
+          },
+          {
+            "name": "MATLAB",
+            "where": "cours"
+          }
+        ]
+      },
+      {
+        "title": "Électronique embarquée et CAO",
+        "items": [
+          {
+            "name": "ESP32",
+            "where": "comp"
+          },
+          {
+            "name": "Web Serial",
+            "where": "comp"
+          },
+          {
+            "name": "Arduino",
+            "where": "cours"
+          },
+          {
+            "name": "SolidWorks",
+            "where": "cours"
+          }
+        ]
+      },
+      {
+        "title": "Laboratoire et qualité pharmaceutique",
+        "items": [
+          {
+            "name": "HPLC",
+            "where": "lab"
+          },
+          {
+            "name": "CPG (GC)",
+            "where": "lab"
+          },
+          {
+            "name": "CCM (TLC)",
+            "where": "lab"
+          },
+          {
+            "name": "Spectrophotométrie UV-Vis",
+            "where": "lab"
+          },
+          {
+            "name": "Karl Fischer",
+            "where": "lab"
+          },
+          {
+            "name": "Dissolution",
+            "where": "lab"
+          },
+          {
+            "name": "BPF (GMP)",
+            "where": "lab"
+          },
+          {
+            "name": "Pharmacopée Européenne",
+            "where": "lab"
+          },
+          {
+            "name": "ICH Q1A(R2)",
+            "where": "lab"
+          },
+          {
+            "name": "ALCOA+",
+            "where": "lab"
+          },
+          {
+            "name": "OOS / OOT",
+            "where": "lab"
+          }
+        ]
       }
     ]
   },
@@ -763,19 +909,11 @@
         "href": "#background"
       },
       {
-        "logo": "suptech",
-        "w": 420,
-        "h": 100,
-        "name": "SUPTECH SANTÉ",
-        "role": "Cycle ingénieur, 2025 – 2028",
-        "href": "#background"
-      },
-      {
         "logo": "uib",
         "w": 420,
         "h": 86,
         "name": "Université Internationale Bleue",
-        "role": "Université de rattachement",
+        "role": "Cycle ingénieur à SUPTECH SANTÉ, 2025 – 2028",
         "href": "#background"
       }
     ]

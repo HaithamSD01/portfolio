@@ -35,7 +35,7 @@
     "copy_fail": "تعذّر النسخ، العنوان معروض بجانبه.",
     "suggest_dismiss": "إغلاق",
     "details_more": "قراءة دراسة الحالة كاملة",
-    "updated": "آخر تحديث: 27 نونبر 2026",
+    "updated": "آخر تحديث: 29 نونبر 2026",
     "source": "الشيفرة المصدرية للموقع",
     "back_top": "العودة إلى الأعلى",
     "new_tab": "(تُفتح في نافذة جديدة)",
@@ -248,72 +248,7 @@
   },
   "skills": {
     "title": "المهارات",
-    "intro": "مرتبة حسب المكان الذي استعملتها فيه فعلًا، بدل أشرطة النسب المئوية.",
-    "groups": [
-      {
-        "title": "استُعملت في الإنتاج",
-        "note": "تدريب Smartovate",
-        "items": [
-          "Python",
-          "FastAPI",
-          "Microsoft AutoGen",
-          "Azure OpenAI (GPT-4o)",
-          "Azure Container Apps",
-          "Container Registry",
-          "Cosmos DB",
-          "Managed Redis",
-          "Log Analytics",
-          "Docker",
-          "pytest / pytest-cov",
-          "Git / GitHub",
-          "Jira، منهجية Agile"
-        ]
-      },
-      {
-        "title": "استُعمل في مسابقة",
-        "note": "NASA Space Apps 2026",
-        "items": [
-          "React",
-          "Vite",
-          "JavaScript",
-          "Vercel",
-          "Gemini API",
-          "ESP32",
-          "Web Serial"
-        ]
-      },
-      {
-        "title": "مورست في المختبر",
-        "note": "تدريب Promopharm",
-        "items": [
-          "HPLC",
-          "CPG (GC)",
-          "CCM (TLC)",
-          "القياس الطيفي UV-Vis",
-          "Karl Fischer",
-          "اختبار الذوبان",
-          "BPF (GMP)",
-          "دستور الأدوية الأوروبي",
-          "ICH Q1A(R2)",
-          "ALCOA+",
-          "OOS / OOT"
-        ]
-      },
-      {
-        "title": "مشاريع ومقررات دراسية",
-        "note": "SUPTECH-SANTÉ",
-        "items": [
-          "C",
-          "C++",
-          "SQL",
-          "تعلم الآلة",
-          "MATLAB",
-          "Arduino",
-          "SolidWorks",
-          "Streamlit"
-        ]
-      }
-    ],
+    "intro": "مرتبة حسب المجال. تُبيّن العلامة أين استعملت كل مهارة فعلًا، بدل أشرطة النسب.",
     "languages_title": "اللغات",
     "languages": [
       {
@@ -327,6 +262,217 @@
       {
         "name": "الإنجليزية",
         "level": "بطلاقة"
+      }
+    ],
+    "legend_title": "العلامات",
+    "used": "استُعملت في",
+    "legend": [
+      {
+        "key": "prod",
+        "label": "الإنتاج",
+        "note": "تدريب Smartovate",
+        "href": "#smartovate"
+      },
+      {
+        "key": "comp",
+        "label": "المسابقة",
+        "note": "NASA Space Apps 2026",
+        "href": "#nasa"
+      },
+      {
+        "key": "lab",
+        "label": "المختبر",
+        "note": "تدريب Promopharm",
+        "href": "#promopharm"
+      },
+      {
+        "key": "cours",
+        "label": "المشاريع والمقررات",
+        "note": "SUPTECH SANTÉ",
+        "href": "#background"
+      }
+    ],
+    "domains": [
+      {
+        "title": "الذكاء الاصطناعي والبيانات",
+        "items": [
+          {
+            "name": "Python",
+            "where": "prod"
+          },
+          {
+            "name": "Azure OpenAI (GPT-4o)",
+            "where": "prod"
+          },
+          {
+            "name": "Microsoft AutoGen",
+            "where": "prod"
+          },
+          {
+            "name": "Gemini API",
+            "where": "comp"
+          },
+          {
+            "name": "تعلم الآلة",
+            "where": "cours"
+          },
+          {
+            "name": "SQL",
+            "where": "cours"
+          },
+          {
+            "name": "Streamlit",
+            "where": "cours"
+          }
+        ]
+      },
+      {
+        "title": "السحابة وDevOps",
+        "items": [
+          {
+            "name": "Azure Container Apps",
+            "where": "prod"
+          },
+          {
+            "name": "Container Registry",
+            "where": "prod"
+          },
+          {
+            "name": "Cosmos DB",
+            "where": "prod"
+          },
+          {
+            "name": "Managed Redis",
+            "where": "prod"
+          },
+          {
+            "name": "Log Analytics",
+            "where": "prod"
+          },
+          {
+            "name": "Docker",
+            "where": "prod"
+          },
+          {
+            "name": "Vercel",
+            "where": "comp"
+          }
+        ]
+      },
+      {
+        "title": "تطوير البرمجيات",
+        "items": [
+          {
+            "name": "FastAPI",
+            "where": "prod"
+          },
+          {
+            "name": "pytest / pytest-cov",
+            "where": "prod"
+          },
+          {
+            "name": "Git / GitHub",
+            "where": "prod"
+          },
+          {
+            "name": "Jira، منهجية Agile",
+            "where": "prod"
+          },
+          {
+            "name": "React",
+            "where": "comp"
+          },
+          {
+            "name": "Vite",
+            "where": "comp"
+          },
+          {
+            "name": "JavaScript",
+            "where": "comp"
+          },
+          {
+            "name": "C",
+            "where": "cours"
+          },
+          {
+            "name": "C++",
+            "where": "cours"
+          },
+          {
+            "name": "MATLAB",
+            "where": "cours"
+          }
+        ]
+      },
+      {
+        "title": "الإلكترونيات المدمجة والتصميم بالحاسوب",
+        "items": [
+          {
+            "name": "ESP32",
+            "where": "comp"
+          },
+          {
+            "name": "Web Serial",
+            "where": "comp"
+          },
+          {
+            "name": "Arduino",
+            "where": "cours"
+          },
+          {
+            "name": "SolidWorks",
+            "where": "cours"
+          }
+        ]
+      },
+      {
+        "title": "المختبر والجودة الصيدلانية",
+        "items": [
+          {
+            "name": "HPLC",
+            "where": "lab"
+          },
+          {
+            "name": "CPG (GC)",
+            "where": "lab"
+          },
+          {
+            "name": "CCM (TLC)",
+            "where": "lab"
+          },
+          {
+            "name": "القياس الطيفي UV-Vis",
+            "where": "lab"
+          },
+          {
+            "name": "Karl Fischer",
+            "where": "lab"
+          },
+          {
+            "name": "اختبار الذوبان",
+            "where": "lab"
+          },
+          {
+            "name": "BPF (GMP)",
+            "where": "lab"
+          },
+          {
+            "name": "دستور الأدوية الأوروبي",
+            "where": "lab"
+          },
+          {
+            "name": "ICH Q1A(R2)",
+            "where": "lab"
+          },
+          {
+            "name": "ALCOA+",
+            "where": "lab"
+          },
+          {
+            "name": "OOS / OOT",
+            "where": "lab"
+          }
+        ]
       }
     ]
   },
@@ -761,19 +907,11 @@
         "href": "#background"
       },
       {
-        "logo": "suptech",
-        "w": 420,
-        "h": 100,
-        "name": "SUPTECH SANTÉ",
-        "role": "سلك المهندسين، 2025 – 2028",
-        "href": "#background"
-      },
-      {
         "logo": "uib",
         "w": 420,
         "h": 86,
         "name": "الجامعة الدولية الزرقاء",
-        "role": "الجامعة الأم",
+        "role": "سلك المهندسين في SUPTECH SANTÉ، 2025 – 2028",
         "href": "#background"
       }
     ]

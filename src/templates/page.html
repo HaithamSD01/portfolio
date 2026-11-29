@@ -299,14 +299,17 @@
       <h2 id="skills-title">{{ c.skills.title }}</h2>
       <p>{{ c.skills.intro }}</p>
     </header>
-    <div class="skill-grid">
-      {% for g in c.skills.groups %}
-      <div class="skill-group">
-        <h3>{{ g.title }} <span class="skill-note">{{ g.note }}</span></h3>
-        <ul class="chips">{% for s in g['items'] %}<li>{{ s }}</li>{% endfor %}</ul>
+    <ul class="skill-legend" aria-label="{{ c.skills.legend_title }}">
+      {% for k in c.skills.legend %}<li><a href="{{ k.href }}"><span class="mk mk-{{ k.key }}" aria-hidden="true"></span><b>{{ k.label }}</b> <span>{{ k.note }}</span></a></li>{% endfor %}
+    </ul>
+    <div class="skill-domains">
+      {% for d in c.skills.domains %}
+      <div class="skill-domain">
+        <h3>{{ d.title }} <span class="skill-count">{{ d['items']|length }}</span></h3>
+        <ul class="chips chips-marked">{% for s in d['items'] %}{% for k in c.skills.legend %}{% if k.key == s.where %}<li><span class="mk mk-{{ s.where }}" aria-hidden="true"></span><bdi>{{ s.name }}</bdi><span class="sr-only"> ({{ c.skills.used }} {{ k.label }})</span></li>{% endif %}{% endfor %}{% endfor %}</ul>
       </div>
       {% endfor %}
-      <div class="skill-group">
+      <div class="skill-domain">
         <h3>{{ c.skills.languages_title }}</h3>
         <ul class="lang-list">{% for l in c.skills.languages %}<li><b>{{ l.name }}</b> <span>{{ l.level }}</span></li>{% endfor %}</ul>
       </div>
