@@ -511,7 +511,13 @@
         "kind": "شهادة مشاركة",
         "logo": "nasa",
         "logo_w": 305,
-        "logo_h": 120
+        "logo_h": 120,
+        "docs": [
+          {
+            "href": "/certificats/haitham-dhaimi-nasa-space-apps-2026.pdf",
+            "label": "عرض الشهادة"
+          }
+        ]
       },
       {
         "title": "AI-MEDX 2026 Global Summit",
@@ -520,7 +526,17 @@
         "kind": "شهادة مشاركة · 18 ساعة من التكوين المستمر (CPD)",
         "logo": "aimedx",
         "logo_w": 251,
-        "logo_h": 120
+        "logo_h": 120,
+        "docs": [
+          {
+            "href": "/certificats/haitham-dhaimi-ai-medx-2026-certificat.pdf",
+            "label": "عرض الشهادة"
+          },
+          {
+            "href": "/certificats/haitham-dhaimi-ai-medx-2026-attestation-amiia.pdf",
+            "label": "إفادة الجمعية"
+          }
+        ]
       },
       {
         "title": "CompTIA Security+ (SY0-701)",
@@ -530,7 +546,13 @@
         "exam": true,
         "logo": "comptia",
         "logo_w": 420,
-        "logo_h": 92
+        "logo_h": 92,
+        "docs": [
+          {
+            "href": "/certificats/haitham-dhaimi-comptia-security-plus-formation.pdf",
+            "label": "عرض الشهادة"
+          }
+        ]
       },
       {
         "title": "AWS Certified AI Practitioner (AIF-C01)",
@@ -540,7 +562,13 @@
         "exam": true,
         "logo": "aws",
         "logo_w": 200,
-        "logo_h": 120
+        "logo_h": 120,
+        "docs": [
+          {
+            "href": "/certificats/haitham-dhaimi-aws-ai-practitioner-formation.pdf",
+            "label": "عرض الشهادة"
+          }
+        ]
       },
       {
         "title": "AI Basic: Overview of AI",
@@ -549,7 +577,13 @@
         "kind": "شهادة دورة · اجتياز امتحان الدورة، وليست شهادة HCIA",
         "logo": "ictacademy",
         "logo_w": 125,
-        "logo_h": 120
+        "logo_h": 120,
+        "docs": [
+          {
+            "href": "/certificats/haitham-dhaimi-huawei-ict-ai-basic.pdf",
+            "label": "عرض الشهادة"
+          }
+        ]
       },
       {
         "title": "Digital Power",
@@ -558,7 +592,13 @@
         "kind": "شهادة دورة · اجتياز امتحان الدورة، وليست شهادة HCIA",
         "logo": "ictacademy",
         "logo_w": 125,
-        "logo_h": 120
+        "logo_h": 120,
+        "docs": [
+          {
+            "href": "/certificats/haitham-dhaimi-huawei-ict-digital-power.pdf",
+            "label": "عرض الشهادة"
+          }
+        ]
       },
       {
         "title": "Seeds for the Future (Huawei Talent Development Flagship Project)",
@@ -567,7 +607,13 @@
         "kind": "شهادة إتمام البرنامج",
         "logo": "huawei",
         "logo_w": 118,
-        "logo_h": 120
+        "logo_h": 120,
+        "docs": [
+          {
+            "href": "/certificats/haitham-dhaimi-huawei-seeds-for-the-future.pdf",
+            "label": "عرض الشهادة"
+          }
+        ]
       },
       {
         "title": "AI for Beginners · Effective Presentations · Business Email",
@@ -576,7 +622,21 @@
         "kind": "شهادات دورات عبر الإنترنت",
         "logo": "hplife",
         "logo_w": 238,
-        "logo_h": 120
+        "logo_h": 120,
+        "docs": [
+          {
+            "href": "/certificats/haitham-dhaimi-hp-life-ai-for-beginners.pdf",
+            "label": "AI for Beginners"
+          },
+          {
+            "href": "/certificats/haitham-dhaimi-hp-life-effective-presentations.pdf",
+            "label": "Effective Presentations"
+          },
+          {
+            "href": "/certificats/haitham-dhaimi-hp-life-business-email.pdf",
+            "label": "Business Email"
+          }
+        ]
       },
       {
         "title": "What Is Generative AI?",
@@ -585,7 +645,13 @@
         "kind": "شهادة دورة عبر الإنترنت",
         "logo": "linkedin",
         "logo_w": 420,
-        "logo_h": 96
+        "logo_h": 96,
+        "docs": [
+          {
+            "href": "/certificats/haitham-dhaimi-linkedin-learning-generative-ai.pdf",
+            "label": "عرض الشهادة"
+          }
+        ]
       },
       {
         "title": "AI Basics: Overview of AI",
@@ -594,9 +660,16 @@
         "kind": "شهادة دورة عبر الإنترنت · اجتياز التقييم",
         "logo": "huawei",
         "logo_w": 118,
-        "logo_h": 120
+        "logo_h": 120,
+        "docs": [
+          {
+            "href": "/certificats/haitham-dhaimi-huawei-talent-ai-basics.pdf",
+            "label": "عرض الشهادة"
+          }
+        ]
       }
-    ]
+    ],
+    "open_pdf": "ملف PDF، علامة تبويب جديدة"
   },
   "involvement": {
     "title": "الانخراط",

@@ -508,7 +508,13 @@
         "kind": "certificat de participation",
         "logo": "nasa",
         "logo_w": 305,
-        "logo_h": 120
+        "logo_h": 120,
+        "docs": [
+          {
+            "href": "/certificats/haitham-dhaimi-nasa-space-apps-2026.pdf",
+            "label": "Voir le certificat"
+          }
+        ]
       },
       {
         "title": "AI-MEDX 2026 Global Summit",
@@ -517,7 +523,17 @@
         "kind": "certificat de participation · 18 h de formation continue (CPD)",
         "logo": "aimedx",
         "logo_w": 251,
-        "logo_h": 120
+        "logo_h": 120,
+        "docs": [
+          {
+            "href": "/certificats/haitham-dhaimi-ai-medx-2026-certificat.pdf",
+            "label": "Voir le certificat"
+          },
+          {
+            "href": "/certificats/haitham-dhaimi-ai-medx-2026-attestation-amiia.pdf",
+            "label": "Attestation de l'AMIIA"
+          }
+        ]
       },
       {
         "title": "CompTIA Security+ (SY0-701)",
@@ -527,7 +543,13 @@
         "exam": true,
         "logo": "comptia",
         "logo_w": 420,
-        "logo_h": 92
+        "logo_h": 92,
+        "docs": [
+          {
+            "href": "/certificats/haitham-dhaimi-comptia-security-plus-formation.pdf",
+            "label": "Voir le certificat"
+          }
+        ]
       },
       {
         "title": "AWS Certified AI Practitioner (AIF-C01)",
@@ -537,7 +559,13 @@
         "exam": true,
         "logo": "aws",
         "logo_w": 200,
-        "logo_h": 120
+        "logo_h": 120,
+        "docs": [
+          {
+            "href": "/certificats/haitham-dhaimi-aws-ai-practitioner-formation.pdf",
+            "label": "Voir le certificat"
+          }
+        ]
       },
       {
         "title": "AI Basic: Overview of AI",
@@ -546,7 +574,13 @@
         "kind": "certificat de cours · examen du cours réussi, pas une certification HCIA",
         "logo": "ictacademy",
         "logo_w": 125,
-        "logo_h": 120
+        "logo_h": 120,
+        "docs": [
+          {
+            "href": "/certificats/haitham-dhaimi-huawei-ict-ai-basic.pdf",
+            "label": "Voir le certificat"
+          }
+        ]
       },
       {
         "title": "Digital Power",
@@ -555,7 +589,13 @@
         "kind": "certificat de cours · examen du cours réussi, pas une certification HCIA",
         "logo": "ictacademy",
         "logo_w": 125,
-        "logo_h": 120
+        "logo_h": 120,
+        "docs": [
+          {
+            "href": "/certificats/haitham-dhaimi-huawei-ict-digital-power.pdf",
+            "label": "Voir le certificat"
+          }
+        ]
       },
       {
         "title": "Seeds for the Future (Huawei Talent Development Flagship Project)",
@@ -564,7 +604,13 @@
         "kind": "certificat de fin de programme",
         "logo": "huawei",
         "logo_w": 118,
-        "logo_h": 120
+        "logo_h": 120,
+        "docs": [
+          {
+            "href": "/certificats/haitham-dhaimi-huawei-seeds-for-the-future.pdf",
+            "label": "Voir le certificat"
+          }
+        ]
       },
       {
         "title": "AI for Beginners · Effective Presentations · Business Email",
@@ -573,7 +619,21 @@
         "kind": "certificats de cours en ligne",
         "logo": "hplife",
         "logo_w": 238,
-        "logo_h": 120
+        "logo_h": 120,
+        "docs": [
+          {
+            "href": "/certificats/haitham-dhaimi-hp-life-ai-for-beginners.pdf",
+            "label": "AI for Beginners"
+          },
+          {
+            "href": "/certificats/haitham-dhaimi-hp-life-effective-presentations.pdf",
+            "label": "Effective Presentations"
+          },
+          {
+            "href": "/certificats/haitham-dhaimi-hp-life-business-email.pdf",
+            "label": "Business Email"
+          }
+        ]
       },
       {
         "title": "What Is Generative AI?",
@@ -582,7 +642,13 @@
         "kind": "certificat de cours en ligne",
         "logo": "linkedin",
         "logo_w": 420,
-        "logo_h": 96
+        "logo_h": 96,
+        "docs": [
+          {
+            "href": "/certificats/haitham-dhaimi-linkedin-learning-generative-ai.pdf",
+            "label": "Voir le certificat"
+          }
+        ]
       },
       {
         "title": "AI Basics: Overview of AI",
@@ -591,9 +657,16 @@
         "kind": "certificat de cours en ligne · évaluation réussie",
         "logo": "huawei",
         "logo_w": 118,
-        "logo_h": 120
+        "logo_h": 120,
+        "docs": [
+          {
+            "href": "/certificats/haitham-dhaimi-huawei-talent-ai-basics.pdf",
+            "label": "Voir le certificat"
+          }
+        ]
       }
-    ]
+    ],
+    "open_pdf": "PDF, nouvel onglet"
   },
   "involvement": {
     "title": "Engagement",

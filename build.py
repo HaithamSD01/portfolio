@@ -281,6 +281,10 @@ def headers(script_hash):
 /assets/img/*
   Cache-Control: public, max-age=2592000
 
+/certificats/*
+  Cache-Control: public, max-age=86400
+  X-Robots-Tag: noindex
+
 /cv/*
   Cache-Control: public, max-age=3600
   X-Robots-Tag: noindex
@@ -298,6 +302,9 @@ def build(make_og=False):
     ASSETS.mkdir(parents=True, exist_ok=True)
     for name in ("style.css", "main.js"):
         shutil.copyfile(SRC / "assets" / name, ASSETS / name)
+    (OUT / "certificats").mkdir(exist_ok=True)
+    for f in (SRC / "certificats").glob("*.pdf"):
+        shutil.copyfile(f, OUT / "certificats" / f.name)
     for f in (SRC / "assets" / "img").rglob("*.webp"):
         target = ASSETS / "img" / f.relative_to(SRC / "assets" / "img")
         target.parent.mkdir(parents=True, exist_ok=True)

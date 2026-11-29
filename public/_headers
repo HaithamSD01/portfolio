@@ -18,6 +18,10 @@
 /assets/img/*
   Cache-Control: public, max-age=2592000
 
+/certificats/*
+  Cache-Control: public, max-age=86400
+  X-Robots-Tag: noindex
+
 /cv/*
   Cache-Control: public, max-age=3600
   X-Robots-Tag: noindex
