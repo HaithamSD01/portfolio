@@ -35,7 +35,7 @@
     "copy_fail": "Copie impossible, l'adresse est affichée à côté.",
     "suggest_dismiss": "Fermer",
     "details_more": "Lire l'étude de cas complète",
-    "updated": "Dernière mise à jour : 29 novembre 2026",
+    "updated": "Dernière mise à jour : 5 décembre 2026",
     "source": "Code source du site",
     "back_top": "Revenir en haut",
     "new_tab": "(nouvel onglet)",
@@ -568,6 +568,21 @@
         ]
       },
       {
+        "title": "AI for Early Detection and Diagnosis in Healthcare",
+        "org": "Huawei ICT Academy",
+        "date": "juin 2026",
+        "kind": "certificat de cours · examen du cours réussi, pas une certification HCIA",
+        "logo": "ictacademy",
+        "logo_w": 125,
+        "logo_h": 120,
+        "docs": [
+          {
+            "href": "/certificats/haitham-dhaimi-huawei-ict-ai-early-detection-healthcare.pdf",
+            "label": "Voir le certificat"
+          }
+        ]
+      },
+      {
         "title": "AI Basic: Overview of AI",
         "org": "Huawei ICT Academy",
         "date": "janvier 2026",
@@ -978,7 +993,7 @@
         "w": 125,
         "h": 120,
         "name": "Huawei ICT Academy",
-        "role": "Cours Digital Power et AI Basic",
+        "role": "Cours Digital Power, AI Basic et IA en santé",
         "href": "#background"
       },
       {
@@ -986,7 +1001,7 @@
         "w": 420,
         "h": 86,
         "name": "Université Internationale Bleue",
-        "role": "Cycle ingénieur à SUPTECH SANTÉ, 2025 – 2028",
+        "role": "SUPTECH SANTÉ : classes préparatoires intégrées et cycle ingénieur, 2023 – 2028",
         "href": "#background"
       }
     ]

@@ -35,7 +35,7 @@
     "copy_fail": "تعذّر النسخ، العنوان معروض بجانبه.",
     "suggest_dismiss": "إغلاق",
     "details_more": "قراءة دراسة الحالة كاملة",
-    "updated": "آخر تحديث: 29 نونبر 2026",
+    "updated": "آخر تحديث: 5 دجنبر 2026",
     "source": "الشيفرة المصدرية للموقع",
     "back_top": "العودة إلى الأعلى",
     "new_tab": "(تُفتح في نافذة جديدة)",
@@ -571,6 +571,21 @@
         ]
       },
       {
+        "title": "AI for Early Detection and Diagnosis in Healthcare",
+        "org": "Huawei ICT Academy",
+        "date": "يونيو 2026",
+        "kind": "شهادة دورة · اجتياز امتحان الدورة، وليست شهادة HCIA",
+        "logo": "ictacademy",
+        "logo_w": 125,
+        "logo_h": 120,
+        "docs": [
+          {
+            "href": "/certificats/haitham-dhaimi-huawei-ict-ai-early-detection-healthcare.pdf",
+            "label": "عرض الشهادة"
+          }
+        ]
+      },
+      {
         "title": "AI Basic: Overview of AI",
         "org": "Huawei ICT Academy",
         "date": "يناير 2026",
@@ -976,7 +991,7 @@
         "w": 125,
         "h": 120,
         "name": "Huawei ICT Academy",
-        "role": "دورتا Digital Power وAI Basic",
+        "role": "دورات Digital Power وAI Basic والذكاء الاصطناعي في الصحة",
         "href": "#background"
       },
       {
@@ -984,7 +999,7 @@
         "w": 420,
         "h": 86,
         "name": "الجامعة الدولية الزرقاء",
-        "role": "سلك المهندسين في SUPTECH SANTÉ، 2025 – 2028",
+        "role": "SUPTECH SANTÉ: الأقسام التحضيرية المدمجة وسلك المهندسين، 2023 – 2028",
         "href": "#background"
       }
     ]

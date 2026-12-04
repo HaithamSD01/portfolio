@@ -35,7 +35,7 @@
     "copy_fail": "Couldn't copy, the address is shown next to it.",
     "suggest_dismiss": "Close",
     "details_more": "Read the full case study",
-    "updated": "Last updated: 29 November 2026",
+    "updated": "Last updated: 5 December 2026",
     "source": "Site source code",
     "back_top": "Back to top",
     "new_tab": "(opens in a new tab)",
@@ -568,6 +568,21 @@
         ]
       },
       {
+        "title": "AI for Early Detection and Diagnosis in Healthcare",
+        "org": "Huawei ICT Academy",
+        "date": "June 2026",
+        "kind": "course certificate · course exam passed, not an HCIA certification",
+        "logo": "ictacademy",
+        "logo_w": 125,
+        "logo_h": 120,
+        "docs": [
+          {
+            "href": "/certificats/haitham-dhaimi-huawei-ict-ai-early-detection-healthcare.pdf",
+            "label": "View certificate"
+          }
+        ]
+      },
+      {
         "title": "AI Basic: Overview of AI",
         "org": "Huawei ICT Academy",
         "date": "January 2026",
@@ -978,7 +993,7 @@
         "w": 125,
         "h": 120,
         "name": "Huawei ICT Academy",
-        "role": "Digital Power and AI Basic courses",
+        "role": "Digital Power, AI Basic and AI in healthcare courses",
         "href": "#background"
       },
       {
@@ -986,7 +1001,7 @@
         "w": 420,
         "h": 86,
         "name": "Université Internationale Bleue",
-        "role": "Engineering degree at SUPTECH SANTÉ, 2025 – 2028",
+        "role": "SUPTECH SANTÉ: integrated preparatory classes and engineering degree, 2023 – 2028",
         "href": "#background"
       }
     ]
