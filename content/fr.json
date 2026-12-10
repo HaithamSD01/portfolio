@@ -52,7 +52,7 @@
   },
   "hero": {
     "kicker": "IA, data & ingénierie digitale",
-    "lead": "J'étudie l'ingénierie digitale et l'intelligence artificielle à <strong>SUPTECH-SANTÉ</strong> (Mohammedia). Cet été, j'ai mis en production un <strong>système multi-agents d'IA générative sur Azure</strong>, et j'ai travaillé un mois dans un <strong>environnement réglementé</strong>, en contrôle qualité pharmaceutique. Ce qui m'intéresse : construire des outils numériques fiables, que des équipes adoptent vraiment, avec la santé comme domaine de prédilection.",
+    "lead": "J'étudie l'ingénierie digitale et l'intelligence artificielle à <strong>SUPTECH-SANTÉ</strong> (Mohammedia). Cet été, j'ai mis en production un <strong>système multi-agents d'IA générative sur Azure</strong>, et j'ai passé un mois en observation dans un <strong>environnement réglementé</strong>, en contrôle qualité pharmaceutique. Ce qui m'intéresse : construire des outils numériques fiables, que des équipes adoptent vraiment, avec la santé comme domaine de prédilection.",
     "availability": "Ouvert aux stages et aux projets en IA, data, cloud et développement, dans la santé comme dans d'autres secteurs.",
     "announce_tag": "Nouveau",
     "announce": "Stage PFA recherché : 2 mois, juillet – septembre 2027.",
@@ -62,7 +62,7 @@
   "metrics": [
     {
       "value": "18/18",
-      "label": "tâches du cahier des charges livrées (Smartovate)"
+      "label": "tâches du backlog livrées (Smartovate)"
     },
     {
       "value": "269/269",
@@ -90,9 +90,9 @@
       "dates": "1<sup>er</sup> juillet – 31 août 2026",
       "title": "Un système multi-agents, du cahier des charges à la production",
       "problem": "Un seul modèle de langage qui produit et vérifie son propre travail laisse passer ses propres erreurs. Smartovate voulait un système où plusieurs agents se répartissent le travail et se contrôlent entre eux, déployé pour de vrai, pas resté dans un notebook.",
-      "my_role": "Seul sur le projet, encadré par Dr. Abdelkhalek Bakkari (CEO). Le cahier des charges venait de l'entreprise : 18 tâches, 4 sprints de deux semaines. L'architecture, le code, les tests, la sécurité et le déploiement, c'est moi.",
+      "my_role": "Seul sur le projet, encadré par Dr. Abdelkhalek Bakkari (CEO). Le backlog venait de l'entreprise : 18 tâches, 4 sprints de deux semaines. L'architecture, le code, les tests, la sécurité et le déploiement, c'est moi.",
       "results": [
-        "<b>18 tâches sur 18</b> du cahier des charges livrées. Chaque clôture dans Jira porte sa preuve technique (trace, capture, commit).",
+        "<b>18 tâches sur 18</b> du backlog livrées. Chaque clôture dans Jira porte sa preuve technique (trace, capture, commit).",
         "<b>100 % de couverture de lignes</b> : 269 instructions sur 269, 63 tests, mesurée avec pytest-cov sur les cinq paquets applicatifs. Je suis parti de 38 %, pour un objectif contractuel de 80 %.",
         "<b>47,3 s de latence médiane en production</b> sur cinq tâches de référence (seuil exigé : 60 s). 15 exécutions réussies sur 15, en trois campagnes.",
         "<b>4 sprints sur 4</b> clôturés en avance, jusqu'à 11 jours avant l'échéance."
@@ -141,33 +141,30 @@
       "id": "promopharm",
       "org": "Promopharm S.A. (groupe Hikma Pharmaceuticals)",
       "place": "Had Soualem, Maroc",
-      "role": "Stagiaire, contrôle qualité physico-chimique",
+      "role": "Stage d'observation, contrôle qualité physico-chimique",
       "dates": "13 juillet – 13 août 2026",
       "title": "Un mois en environnement réglementé : le contrôle qualité pharmaceutique",
       "problem": "Un médicament ne se juge pas à l'œil. Je voulais voir de l'intérieur comment un laboratoire transforme une mesure en décision de conformité, et à quelles conditions cette décision reste défendable devant un inspecteur des années après la fabrication du lot.",
-      "my_role": "Stage d'immersion de première année du cycle ingénieur, encadré par M. Hicham Touil, superviseur du laboratoire. J'ai tourné sur les postes matières premières, produits finis, stabilité et chromatographie : d'abord en observant, puis en pratiquant sous supervision.",
+      "my_role": "Stage d'immersion de première année du cycle ingénieur, encadré par M. Hicham Touil, superviseur du laboratoire. J'ai tourné sur les postes matières premières, produits finis, stabilité et chromatographie : en observation : j'ai vu les techniques fonctionner et j'en ai compris la logique, sans les manipuler moi-même.",
       "results": [
         "<b>Une analyse suivie de bout en bout</b> : un dosage HPLC avec recherche des produits de dégradation, de la pesée jusqu'à la ligne signée dans le registre, en passant par la conformité du système et le calcul.",
-        "<b>Une non-conformité d'aspect repérée</b> lors d'un contrôle visuel (particules étrangères dans une pommade). Le seul résultat non conforme que j'ai vu pendant le stage, et il est venu d'un œil, pas d'un instrument.",
+        "<b>Une non-conformité d'aspect observée</b> lors d'un contrôle visuel auquel j'ai assisté (particules étrangères dans une pommade). Le seul résultat non conforme que j'ai vu pendant le stage, et il est venu d'un œil, pas d'un instrument.",
         "<b>Un rapport de 64 pages</b> structuré comme un audit : circuit du médicament, cadre qualité, étude de cas, observations et pistes d'amélioration.",
         "<b>Une proposition</b> soumise au dispositif d'idées du laboratoire : un jumeau numérique du laboratoire et un assistant de calcul pour vérifier les dilutions. C'est une proposition, pas une réalisation."
       ],
       "stack": [
         "HPLC",
         "CPG",
-        "CCM",
         "UV-Vis",
-        "Karl Fischer",
-        "Dissolution",
         "BPF / GMP",
         "ICH Q1A(R2)",
         "ALCOA+",
         "Empower"
       ],
-      "approach_title": "Ce que j'ai pratiqué",
+      "approach_title": "Ce que j'ai observé et appris",
       "approach": [
-        "Les techniques du plateau : chromatographie liquide (HPLC) et gazeuse (CPG), chromatographie sur couche mince, spectrophotométrie UV-Visible, titrage Karl Fischer, dissolution et désagrégation, pH-métrie et conductimétrie.",
-        "Le cadre qui donne leur valeur aux mesures : Bonnes Pratiques de Fabrication, Pharmacopée Européenne, ICH Q1A(R2) pour la stabilité, intégrité des données ALCOA+, traitement des résultats hors spécification et hors tendance (OOS/OOT).",
+        "Les techniques du plateau, vues en fonctionnement et comprises dans leur principe, sans les manipuler moi-même : chromatographie liquide (HPLC) et gazeuse (CPG), spectrophotométrie UV-Visible, dissolution.",
+        "Le cadre qui donne leur valeur aux mesures, étudié et appliqué à l'analyse de cas de mon rapport : Bonnes Pratiques de Fabrication, Pharmacopée Européenne, ICH Q1A(R2) pour la stabilité, intégrité des données ALCOA+, traitement des résultats hors spécification et hors tendance (OOS/OOT).",
         "Au-delà du laboratoire : une visite de la production (zones à atmosphère contrôlée, cascade de pressions, conditionnement) et un passage en microbiologie."
       ],
       "diagram": false,
@@ -279,7 +276,7 @@
       {
         "key": "lab",
         "label": "Laboratoire",
-        "note": "stage Promopharm",
+        "note": "stage d'observation Promopharm",
         "href": "#promopharm"
       },
       {
@@ -423,7 +420,7 @@
         ]
       },
       {
-        "title": "Laboratoire et qualité pharmaceutique",
+        "title": "Laboratoire et qualité pharmaceutique (notions, stage d'observation)",
         "items": [
           {
             "name": "HPLC",
@@ -434,19 +431,7 @@
             "where": "lab"
           },
           {
-            "name": "CCM (TLC)",
-            "where": "lab"
-          },
-          {
             "name": "Spectrophotométrie UV-Vis",
-            "where": "lab"
-          },
-          {
-            "name": "Karl Fischer",
-            "where": "lab"
-          },
-          {
-            "name": "Dissolution",
             "where": "lab"
           },
           {
@@ -480,13 +465,13 @@
         "school": "SUPTECH-SANTÉ, Université Internationale Bleue — Mohammedia",
         "dates": "2025 – 2028",
         "title": "Cycle ingénieur, Génie Digital et Intelligence Artificielle en Santé",
-        "text": "Actuellement en 2<sup>e</sup> année. Cours clés : machine learning, data mining appliqué au médical, traitement d'image médicale, imagerie médicale, traitement du signal, bases de données, physiologie."
+        "text": "Actuellement en 2<sup>e</sup> année. Major de promotion GDIAS 2025-26 (1<sup>er</sup>, moyenne 16,87/20). Cours validés : bases de données, traitement du signal, physiologie. En cours : machine learning, data mining appliqué au médical, traitement d'image médicale, imagerie médicale."
       },
       {
         "school": "SUPTECH-SANTÉ — Mohammedia",
         "dates": "2023 – 2025",
         "title": "Classes préparatoires intégrées",
-        "text": "Mathématiques, physique et sciences de l'ingénieur."
+        "text": "Mathématiques, physique et sciences de l'ingénieur. Rang 2<sup>e</sup>/174 (2023-24), puis 3<sup>e</sup>/163 (2024-25)."
       },
       {
         "school": "Lycée Alexandre — Casablanca",
@@ -689,8 +674,8 @@
       {
         "org": "AMIIA",
         "dates": "depuis juil. 2026",
-        "title": "Membre actif et délégué",
-        "text": "Association Marocaine pour l'Innovation en Intelligence Artificielle. Représentation de l'association dans des sommets et forums du secteur, dont AI-MEDX 2026 à l'UM6P. Plaidoyer pour l'IA explicable, la protection des données et un cadre éthique en santé numérique."
+        "title": "Membre actif",
+        "text": "Association Marocaine pour l'Innovation en Intelligence Artificielle. Participation aux événements du secteur, dont AI-MEDX 2026 à l'UM6P. Intérêt pour l'IA explicable, la protection des données et un cadre éthique en santé numérique."
       },
       {
         "org": "AIESEC Mohammedia",
@@ -706,7 +691,7 @@
       },
       {
         "org": "Association des Amis de Hay Hassani",
-        "dates": "2024 – 2026",
+        "dates": "2024 – 2025",
         "title": "Bénévole à l'organisation de la Course internationale de Casablanca (10 km)",
         "text": "Logistique de plusieurs éditions, dont la 13<sup>e</sup> (février 2024) et la 14<sup>e</sup> (février 2025), courses enfants et adultes."
       },
@@ -714,7 +699,7 @@
         "org": "SUPTECH-SANTÉ",
         "dates": "2024 – 2026",
         "title": "Événements et tournois d'échecs",
-        "text": "Co-organisation d'événements de l'école et des tournois inter-classes. 2<sup>e</sup> place en 2024, 3<sup>e</sup> en 2025."
+        "text": "Co-organisation d'événements de l'école et des tournois inter-classes. 2<sup>e</sup> place par équipe en 2024, 3<sup>e</sup> par équipe en 2025."
       },
       {
         "org": "Digital Upskilling MENA AI Forum",
@@ -812,19 +797,20 @@
     "id": "aimedx",
     "kicker": "Événement international",
     "org": "AI-MEDX 2026 — AI in Medicine with eXplainability",
-    "role": "Délégué officiel de l'AMIIA",
+    "role": "Participant, membre actif de l'AMIIA",
     "place": "UM6P, Benguerir",
     "dates": "2 – 4 novembre 2026",
     "title": "Trois jours sur l'IA médicale explicable",
-    "text": "Sommet international sur l'IA en médecine et son explicabilité, accueilli par l'Université Mohammed VI Polytechnique. J'y ai représenté l'AMIIA, l'association dont je suis membre actif, au sein de sa délégation.",
+    "text": "Sommet international sur l'IA en médecine et son explicabilité, accueilli par l'Université Mohammed VI Polytechnique. J'y ai participé en tant que membre actif de l'AMIIA : la partie virtuelle (certificat de formation continue, 1 – 4 novembre), puis l'événement en présentiel.",
     "points": [
       "<b>Ce que j'y ai suivi :</b> des interventions de chercheurs, de médecins et d'industriels sur l'IA clinique, l'explicabilité (XAI), la souveraineté des données de santé et la formation médicale.",
-      "<b>Ce que j'y ai fait :</b> représenter l'association et échanger avec des chercheurs, des cliniciens et des ingénieurs du Maroc et de l'étranger.",
+      "<b>Ce que j'y ai fait :</b> assister aux sessions en tant que membre actif de l'association et échanger avec des chercheurs, des cliniciens et des ingénieurs du Maroc et de l'étranger.",
       "<b>Ce que j'en retiens :</b> en santé, la performance brute ne suffit pas, un modèle doit pouvoir être audité pour gagner la confiance des cliniciens. C'est le réflexe de mes deux stages : un journal d'audit sur Cosmos DB d'un côté, l'intégrité des données ALCOA+ de l'autre."
     ],
     "proofs_label": "Preuves",
     "proofs": [
-      "Attestation de participation de l'AMIIA, émise à Rabat le 4 novembre 2026 (réf. AMIIA/AI-MEDX/2026/004)"
+      "Attestation de participation de l'AMIIA, émise à Rabat le 4 novembre 2026 (réf. AMIIA/AI-MEDX/2026/004)",
+      "Certificat de formation continue (CPD) du sommet : 18 heures, 1 – 4 novembre 2026"
     ]
   },
   "nasa": {
@@ -874,7 +860,7 @@
         "w": 640,
         "h": 360,
         "pos": "",
-        "caption": "AI-MEDX 2026 : délégué de l'AMIIA, avec la plaque de l'événement à mon nom."
+        "caption": "AI-MEDX 2026 : participant et membre actif de l'AMIIA, avec la plaque de l'événement à mon nom."
       },
       {
         "img": "rallyia-trophy",
@@ -961,7 +947,7 @@
         "w": 251,
         "h": 120,
         "name": "AI-MEDX 2026",
-        "role": "Sommet, délégué de l'AMIIA",
+        "role": "Sommet, membre actif de l'AMIIA",
         "href": "#aimedx"
       },
       {

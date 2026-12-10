@@ -52,7 +52,7 @@
   },
   "hero": {
     "kicker": "AI, data & digital engineering",
-    "lead": "I study digital engineering and artificial intelligence at <strong>SUPTECH-SANTÉ</strong> (Mohammedia, Morocco). This summer I shipped a <strong>generative-AI multi-agent system to production on Azure</strong>, and spent a month in a <strong>regulated environment</strong>, in pharmaceutical quality control. What I care about: building reliable digital tools that teams actually adopt, with healthcare as my field of choice.",
+    "lead": "I study digital engineering and artificial intelligence at <strong>SUPTECH-SANTÉ</strong> (Mohammedia, Morocco). This summer I shipped a <strong>generative-AI multi-agent system to production on Azure</strong>, and spent a month observing in a <strong>regulated environment</strong>, in pharmaceutical quality control. What I care about: building reliable digital tools that teams actually adopt, with healthcare as my field of choice.",
     "availability": "Open to internships and projects in AI, data, cloud and software, in healthcare and beyond.",
     "announce_tag": "New",
     "announce": "Looking for a 2-month PFA internship, July – September 2027.",
@@ -62,7 +62,7 @@
   "metrics": [
     {
       "value": "18/18",
-      "label": "specification tasks delivered (Smartovate)"
+      "label": "backlog tasks delivered (Smartovate)"
     },
     {
       "value": "269/269",
@@ -90,9 +90,9 @@
       "dates": "1 July – 31 August 2026",
       "title": "A multi-agent system, from specification to production",
       "problem": "A single language model that produces and checks its own work lets its own mistakes through. Smartovate wanted a system where several agents split the work and check each other, deployed for real rather than left in a notebook.",
-      "my_role": "Solo on the project, supervised by Dr. Abdelkhalek Bakkari (CEO). The specification came from the company: 18 tasks over four two-week sprints. Architecture, code, tests, security and deployment were mine.",
+      "my_role": "Solo on the project, supervised by Dr. Abdelkhalek Bakkari (CEO). The backlog came from the company: 18 tasks over four two-week sprints. Architecture, code, tests, security and deployment were mine.",
       "results": [
-        "<b>18 out of 18</b> specification tasks delivered. Every closed ticket in Jira carries its technical evidence (log, screenshot, commit).",
+        "<b>18 out of 18</b> backlog tasks delivered. Every closed ticket in Jira carries its technical evidence (log, screenshot, commit).",
         "<b>100% line coverage</b>: 269 of 269 statements, 63 tests, measured with pytest-cov across the five application packages. I started from 38%; the contractual target was 80%.",
         "<b>47.3 s median latency in production</b> over five reference tasks (required threshold: 60 s). 15 successful runs out of 15, across three campaigns.",
         "<b>4 sprints out of 4</b> closed early, up to 11 days ahead of the deadline."
@@ -141,33 +141,30 @@
       "id": "promopharm",
       "org": "Promopharm S.A. (Hikma Pharmaceuticals group)",
       "place": "Had Soualem, Morocco",
-      "role": "Intern, physico-chemical quality control",
+      "role": "Observation internship, physico-chemical quality control",
       "dates": "13 July – 13 August 2026",
       "title": "One month in a regulated environment: pharmaceutical quality control",
       "problem": "You can't judge a medicine by looking at it. I wanted to see from the inside how a lab turns a measurement into a compliance decision, and what it takes for that decision to still hold up in front of an inspector years after the batch was made.",
-      "my_role": "First-year engineering immersion internship, supervised by Mr. Hicham Touil, lab supervisor. I rotated across raw materials, finished products, stability and chromatography: watching first, then practising under supervision.",
+      "my_role": "First-year engineering immersion internship, supervised by Mr. Hicham Touil, lab supervisor. I rotated across raw materials, finished products, stability and chromatography: as an observer: I saw the techniques in use and learned the logic behind them, without operating them myself.",
       "results": [
         "<b>One analysis followed end to end</b>: an HPLC assay with degradation-product testing, from weighing to the signed line in the logbook, through system suitability and the calculation.",
-        "<b>An appearance non-conformity spotted</b> during a visual check (foreign particles in an ointment). The only out-of-spec result I saw during the internship, and it came from an eye, not an instrument.",
+        "<b>An appearance non-conformity observed</b> during a visual check I attended (foreign particles in an ointment). The only out-of-spec result I saw during the internship, and it came from an eye, not an instrument.",
         "<b>A 64-page report</b> written as an audit: the medicine's journey through the site, the quality framework, a case study, observations and improvement ideas.",
         "<b>A proposal</b> submitted to the lab's improvement-ideas scheme: a digital twin of the lab and a calculation assistant to check dilutions. A proposal, not something built."
       ],
       "stack": [
         "HPLC",
         "GC",
-        "TLC",
         "UV-Vis",
-        "Karl Fischer",
-        "Dissolution",
         "GMP",
         "ICH Q1A(R2)",
         "ALCOA+",
         "Empower"
       ],
-      "approach_title": "What I practised",
+      "approach_title": "What I observed and learned",
       "approach": [
-        "The lab's techniques: liquid (HPLC) and gas (GC) chromatography, thin-layer chromatography, UV-Visible spectrophotometry, Karl Fischer titration, dissolution and disintegration, pH and conductivity measurement.",
-        "The framework that gives measurements their value: Good Manufacturing Practice, European Pharmacopoeia, ICH Q1A(R2) for stability, ALCOA+ data integrity, out-of-specification and out-of-trend handling (OOS/OOT).",
+        "The lab's techniques, seen in operation and understood in principle, without operating them myself: liquid (HPLC) and gas (GC) chromatography, UV-Visible spectrophotometry, dissolution.",
+        "The framework that gives measurements their value, studied and applied to the case analysis in my report: Good Manufacturing Practice, European Pharmacopoeia, ICH Q1A(R2) for stability, ALCOA+ data integrity, out-of-specification and out-of-trend handling (OOS/OOT).",
         "Beyond the lab: a visit to production (controlled-atmosphere areas, pressure cascade, packaging) and time in microbiology."
       ],
       "diagram": false,
@@ -279,7 +276,7 @@
       {
         "key": "lab",
         "label": "Laboratory",
-        "note": "Promopharm internship",
+        "note": "Promopharm observation internship",
         "href": "#promopharm"
       },
       {
@@ -423,7 +420,7 @@
         ]
       },
       {
-        "title": "Laboratory and pharmaceutical quality",
+        "title": "Laboratory and pharmaceutical quality (notions, observation internship)",
         "items": [
           {
             "name": "HPLC",
@@ -434,19 +431,7 @@
             "where": "lab"
           },
           {
-            "name": "TLC",
-            "where": "lab"
-          },
-          {
             "name": "UV-Vis spectrophotometry",
-            "where": "lab"
-          },
-          {
-            "name": "Karl Fischer",
-            "where": "lab"
-          },
-          {
-            "name": "Dissolution",
             "where": "lab"
           },
           {
@@ -480,13 +465,13 @@
         "school": "SUPTECH-SANTÉ, Université Internationale Bleue — Mohammedia",
         "dates": "2025 – 2028",
         "title": "Engineering degree, Digital Engineering and Artificial Intelligence in Healthcare",
-        "text": "Currently in 2nd year. Key courses: machine learning, data mining for medical applications, medical image processing, medical imaging, signal processing, databases, physiology."
+        "text": "Currently in 2nd year. Top of the GDIAS class 2025-26 (1st, average 16.87/20). Completed courses: databases, signal processing, physiology. In progress: machine learning, data mining for medical applications, medical image processing, medical imaging."
       },
       {
         "school": "SUPTECH-SANTÉ — Mohammedia",
         "dates": "2023 – 2025",
         "title": "Integrated preparatory classes",
-        "text": "Mathematics, physics and engineering sciences."
+        "text": "Mathematics, physics and engineering sciences. Rank 2nd/174 (2023-24), then 3rd/163 (2024-25)."
       },
       {
         "school": "Lycée Alexandre — Casablanca",
@@ -689,8 +674,8 @@
       {
         "org": "AMIIA",
         "dates": "since Jul 2026",
-        "title": "Active member and delegate",
-        "text": "Moroccan Association for Innovation in Artificial Intelligence. Representing the association at sector summits and forums, including AI-MEDX 2026 at UM6P. Advocating for explainable AI, data protection and an ethical framework in digital health."
+        "title": "Active member",
+        "text": "Moroccan Association for Innovation in Artificial Intelligence. Taking part in sector events, including AI-MEDX 2026 at UM6P. Interested in explainable AI, data protection and an ethical framework in digital health."
       },
       {
         "org": "AIESEC Mohammedia",
@@ -706,7 +691,7 @@
       },
       {
         "org": "Association des Amis de Hay Hassani",
-        "dates": "2024 – 2026",
+        "dates": "2024 – 2025",
         "title": "Volunteer, Casablanca International 10 km race",
         "text": "Logistics across several editions, including the 13th (February 2024) and 14th (February 2025), for children's and adults' races."
       },
@@ -714,7 +699,7 @@
         "org": "SUPTECH-SANTÉ",
         "dates": "2024 – 2026",
         "title": "Events and chess tournaments",
-        "text": "Co-organised school events and inter-class tournaments. 2nd place in 2024, 3rd in 2025."
+        "text": "Co-organised school events and inter-class tournaments. Team 2nd place in 2024, team 3rd in 2025."
       },
       {
         "org": "Digital Upskilling MENA AI Forum",
@@ -812,19 +797,20 @@
     "id": "aimedx",
     "kicker": "International event",
     "org": "AI-MEDX 2026 — AI in Medicine with eXplainability",
-    "role": "Official delegate of AMIIA",
+    "role": "Participant, active member of AMIIA",
     "place": "UM6P, Benguerir",
     "dates": "2 – 4 November 2026",
     "title": "Three days on explainable medical AI",
-    "text": "An international summit on AI in medicine and its explainability, hosted by Mohammed VI Polytechnic University. I represented AMIIA, the association where I am an active member, as part of its delegation.",
+    "text": "An international summit on AI in medicine and its explainability, hosted by Mohammed VI Polytechnic University. I took part as an active member of AMIIA: the virtual part (CPD certificate, 1 – 4 November), then the in-person event.",
     "points": [
       "<b>What I followed:</b> talks by researchers, physicians and industry leaders on clinical AI, explainability (XAI), health-data sovereignty and medical education.",
-      "<b>What I did:</b> represented the association and exchanged with researchers, clinicians and engineers from Morocco and abroad.",
+      "<b>What I did:</b> attended the sessions as an active member of the association and exchanged with researchers, clinicians and engineers from Morocco and abroad.",
       "<b>What I take away:</b> in healthcare, raw performance is not enough; a model has to be auditable to earn clinicians' trust. That is the habit from both my internships: an audit log on Cosmos DB on one side, ALCOA+ data integrity on the other."
     ],
     "proofs_label": "Proof",
     "proofs": [
-      "AMIIA certificate of participation, issued in Rabat on 4 November 2026 (ref. AMIIA/AI-MEDX/2026/004)"
+      "AMIIA certificate of participation, issued in Rabat on 4 November 2026 (ref. AMIIA/AI-MEDX/2026/004)",
+      "Summit CPD certificate: 18 hours, 1 – 4 November 2026"
     ]
   },
   "nasa": {
@@ -874,7 +860,7 @@
         "w": 640,
         "h": 360,
         "pos": "",
-        "caption": "AI-MEDX 2026: AMIIA delegate, with the event plaque bearing my name."
+        "caption": "AI-MEDX 2026: participant and active AMIIA member, with the event plaque bearing my name."
       },
       {
         "img": "rallyia-trophy",
@@ -961,7 +947,7 @@
         "w": 251,
         "h": 120,
         "name": "AI-MEDX 2026",
-        "role": "Summit, AMIIA delegate",
+        "role": "Summit, active AMIIA member",
         "href": "#aimedx"
       },
       {
