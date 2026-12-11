@@ -35,7 +35,7 @@
     "copy_fail": "تعذّر النسخ، العنوان معروض بجانبه.",
     "suggest_dismiss": "إغلاق",
     "details_more": "قراءة دراسة الحالة كاملة",
-    "updated": "آخر تحديث: 5 دجنبر 2026",
+    "updated": "آخر تحديث: 11 دجنبر 2026",
     "source": "الشيفرة المصدرية للموقع",
     "back_top": "العودة إلى الأعلى",
     "new_tab": "(تُفتح في نافذة جديدة)",
@@ -978,7 +978,7 @@
         "h": 120,
         "name": "Huawei ICT Academy",
         "role": "دورات Digital Power وAI Basic والذكاء الاصطناعي في الصحة",
-        "href": "#background"
+        "href": "#certifications"
       },
       {
         "logo": "uib",

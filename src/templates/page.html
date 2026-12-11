@@ -57,8 +57,9 @@
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/assets/img/portrait-800.webp" as="image" type="image/webp" fetchpriority="high" media="(min-width: 861px)">
 <link rel="preload" href="/assets/fonts/{{ preload_font }}" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/style.css?v={{ css_v }}">
+<style>{{ css_inline }}</style>
 <script type="application/ld+json">{{ jsonld }}</script>
 </head>
 <body id="top">
@@ -79,10 +80,10 @@
     <div class="site-menu" id="site-menu">
       <nav aria-label="{{ c.ui.nav_label }}">
         <ul class="nav-links">
+          <li><a href="#background">{{ c.ui.nav.path }}</a></li>
           <li><a href="#experience">{{ c.ui.nav.xp }}</a></li>
           <li><a href="#projects">{{ c.ui.nav.proj }}</a></li>
           <li><a href="#skills">{{ c.ui.nav.skills }}</a></li>
-          <li><a href="#background">{{ c.ui.nav.path }}</a></li>
           <li><a href="#contact">{{ c.ui.nav.contact }}</a></li>
         </ul>
       </nav>
@@ -168,6 +169,25 @@
       {% for m in c.metrics %}<li><span class="metric-value">{{ m.value | safe }}</span><span class="metric-label">{{ m.label }}</span></li>
       {% endfor %}
     </ul>
+  </div>
+</section>
+
+<section class="section section-alt" id="background" aria-labelledby="edu-title">
+  <div class="wrap">
+    <header class="section-head">
+      <h2 id="edu-title">{{ c.education.title }}</h2>
+    </header>
+    <div class="edu-wrap">
+      <ol class="timeline">
+        {% for e in c.education['items'] %}
+        <li>
+          <p class="tl-meta"><span>{{ e.school }}</span><span>{{ e.dates }}</span></p>
+          <h3>{{ e.title }}</h3>
+          <p>{{ e.text | safe }}</p>
+        </li>
+        {% endfor %}
+      </ol>
+    </div>
   </div>
 </section>
 
@@ -317,23 +337,8 @@
   </div>
 </section>
 
-<section class="section section-alt" id="background" aria-labelledby="edu-title">
-  <div class="wrap bg-grid">
-    <div>
-      <header class="section-head">
-        <h2 id="edu-title">{{ c.education.title }}</h2>
-      </header>
-      <ol class="timeline">
-        {% for e in c.education['items'] %}
-        <li>
-          <p class="tl-meta"><span>{{ e.school }}</span><span>{{ e.dates }}</span></p>
-          <h3>{{ e.title }}</h3>
-          <p>{{ e.text | safe }}</p>
-        </li>
-        {% endfor %}
-      </ol>
-    </div>
-    <div>
+<section class="section section-alt" id="certifications" aria-labelledby="train-title">
+  <div class="wrap">
       <header class="section-head">
         <h2 id="train-title">{{ c.trainings.title }}</h2>
         <p>{{ c.trainings.intro }}</p>
@@ -351,7 +356,6 @@
         </li>
         {% endfor %}
       </ul>
-    </div>
   </div>
 </section>
 

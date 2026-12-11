@@ -39,9 +39,444 @@
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/assets/img/portrait-800.webp" as="image" type="image/webp" fetchpriority="high" media="(min-width: 861px)">
 <link rel="preload" href="/assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/style.css?v=be7e740f3b">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"ProfilePage","@id":"https://haithamdhaimiportfolio.netlify.app/#page","url":"https://haithamdhaimiportfolio.netlify.app/","name":"Haitham Dhaimi — Élève ingénieur en IA, data et ingénierie digitale","description":"Haitham Dhaimi, élève ingénieur en IA et ingénierie digitale à SUPTECH-SANTÉ (Mohammedia, Maroc). Système multi-agents d'IA mis en production sur Azure, Huawei Seeds for the Future, NASA Space Apps Challenge 2026, stage en environnement réglementé chez Promopharm (groupe Hikma). Projets, CV et contact.","inLanguage":"fr","dateModified":"2026-12-05","isPartOf":{"@id":"https://haithamdhaimiportfolio.netlify.app/#website"},"mainEntity":{"@id":"https://haithamdhaimiportfolio.netlify.app/#person"}},{"@type":"Person","@id":"https://haithamdhaimiportfolio.netlify.app/#person","name":"Haitham Dhaimi","alternateName":["Haitham DHAIMI","Dhaimi Haitham","DHAIMI Haitham","هيثم الدهيمي","الدهيمي هيثم"],"givenName":"Haitham","familyName":"Dhaimi","url":"https://haithamdhaimiportfolio.netlify.app/","image":"https://haithamdhaimiportfolio.netlify.app/assets/og-fr.png","jobTitle":"Élève ingénieur en IA et ingénierie digitale","email":"mailto:dhaimihaithambusiness@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Casablanca","addressCountry":"MA"},"affiliation":{"@type":"CollegeOrUniversity","name":"SUPTECH-SANTÉ","parentOrganization":{"@type":"CollegeOrUniversity","name":"Université Internationale Bleue"},"address":{"@type":"PostalAddress","addressLocality":"Mohammedia","addressCountry":"MA"}},"alumniOf":{"@type":"HighSchool","name":"Lycée Alexandre"},"knowsAbout":["Intelligence artificielle","Science des données","IA générative","Systèmes multi-agents","Microsoft AutoGen","Microsoft Azure","Santé numérique","Contrôle qualité pharmaceutique","HPLC","Bonnes pratiques de fabrication (BPF/GMP)","Python","FastAPI","Docker","Cloud computing","5G","Traitement d'image médicale","Explicabilité de l'IA (XAI)","IA générative appliquée (Gemini)","React","ESP32"],"memberOf":{"@type":"Organization","name":"AMIIA — Association Marocaine pour l'Innovation en Intelligence Artificielle"},"knowsLanguage":["ar","fr","en"],"sameAs":["https://www.linkedin.com/in/haitham-dhaimi","https://github.com/HaithamSD01"]},{"@type":"WebSite","@id":"https://haithamdhaimiportfolio.netlify.app/#website","url":"https://haithamdhaimiportfolio.netlify.app/","name":"Haitham Dhaimi","inLanguage":["fr","en","ar"],"publisher":{"@id":"https://haithamdhaimiportfolio.netlify.app/#person"}}]}</script>
+<style>/* Haitham Dhaimi — portfolio
+   Palette : bleu nuit (dominant), sarcelle (actions), or (ornement uniquement).
+   Tous les espacements directionnels utilisent les propriétés logiques (RTL prêt). */
+
+@font-face{font-family:"Amiri";font-style:normal;font-weight:700;font-display:swap;
+  src:url(/assets/fonts/amiri-latin-700-normal.woff2) format("woff2");
+  unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Amiri";font-style:normal;font-weight:700;font-display:swap;
+  src:url(/assets/fonts/amiri-arabic-700-normal.woff2) format("woff2");
+  unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:"Plex";font-style:normal;font-weight:400;font-display:swap;
+  src:url(/assets/fonts/ibm-plex-sans-latin-400-normal.woff2) format("woff2");
+  unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Plex";font-style:normal;font-weight:600;font-display:swap;
+  src:url(/assets/fonts/ibm-plex-sans-latin-600-normal.woff2) format("woff2");
+  unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Plex";font-style:normal;font-weight:400;font-display:swap;
+  src:url(/assets/fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2) format("woff2");
+  unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:"Plex";font-style:normal;font-weight:600;font-display:swap;
+  src:url(/assets/fonts/ibm-plex-sans-arabic-arabic-600-normal.woff2) format("woff2");
+  unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:"Plex Mono";font-style:normal;font-weight:400;font-display:swap;
+  src:url(/assets/fonts/ibm-plex-mono-latin-400-normal.woff2) format("woff2")}
+
+/* ---------- Jetons de couleur ---------- */
+:root{
+  color-scheme:light;
+  --bg:#F5F0E4; --surface:#FFFCF5; --surface-2:#EDE5D3;
+  --text:#13203A; --muted:#4A5470; --line:rgba(19,32,58,.15); --line-strong:rgba(19,32,58,.28);
+  --accent:#0A6B64; --accent-ink:#FFFFFF; --accent-soft:rgba(10,107,100,.10);
+  --ornament:#B3820F; --ornament-soft:rgba(179,130,15,.30); --gold-text:#7F5905;
+  --warn:#9A3F12; --pattern-opacity:.55;
+  --shadow:0 1px 2px rgba(19,32,58,.06),0 8px 24px rgba(19,32,58,.06);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --bg:#0B121F; --surface:#121C31; --surface-2:#17233B;
+    --text:#EFE8D9; --muted:#A8B0C4; --line:rgba(212,160,23,.17); --line-strong:rgba(212,160,23,.32);
+    --accent:#3CC9BB; --accent-ink:#04140F; --accent-soft:rgba(60,201,187,.12);
+    --ornament:#D4A017; --ornament-soft:rgba(212,160,23,.32); --gold-text:#E3B53A;
+    --warn:#F0A070; --pattern-opacity:.5;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 10px 30px rgba(0,0,0,.25);
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --bg:#0B121F; --surface:#121C31; --surface-2:#17233B;
+  --text:#EFE8D9; --muted:#A8B0C4; --line:rgba(212,160,23,.17); --line-strong:rgba(212,160,23,.32);
+  --accent:#3CC9BB; --accent-ink:#04140F; --accent-soft:rgba(60,201,187,.12);
+  --ornament:#D4A017; --ornament-soft:rgba(212,160,23,.32); --gold-text:#E3B53A;
+  --warn:#F0A070; --pattern-opacity:.5;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 10px 30px rgba(0,0,0,.25);
+}
+
+/* ---------- Base ---------- */
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:5.5rem}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Plex",system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-size:1.0625rem;line-height:1.65;text-rendering:optimizeLegibility}
+[dir="rtl"] body{line-height:1.85;font-size:1.09rem}
+h1,h2,h3,h4{margin:0;font-weight:700;line-height:1.2}
+h2,h1{font-family:"Amiri",Georgia,serif}
+p{margin:0}
+ul,ol{margin:0;padding:0;list-style:none}
+a{color:var(--accent);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+code{font-family:"Plex Mono",ui-monospace,Menlo,monospace;font-size:.86em;background:var(--accent-soft);padding:.05em .35em;border-radius:4px;direction:ltr;unicode-bidi:isolate}
+sup{font-size:.68em;line-height:0}
+abbr{text-decoration:none}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.wrap{width:100%;max-width:1120px;margin-inline:auto;padding-inline:clamp(16px,4vw,32px)}
+.skip-link{position:absolute;inset-inline-start:16px;top:-80px;z-index:100;background:var(--accent);color:var(--accent-ink);
+  padding:.7rem 1rem;border-radius:0 0 8px 8px;font-weight:600;text-decoration:none}
+.skip-link:focus{top:0}
+
+/* ---------- En-tête ---------- */
+.site-header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);
+  backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-block-end:1px solid var(--line)}
+.header-row{display:flex;align-items:center;gap:1rem;min-height:4.25rem}
+.brand{display:flex;align-items:center;gap:.6rem;color:var(--text);text-decoration:none;font-family:"Amiri",Georgia,serif;font-weight:700;font-size:1.25rem;white-space:nowrap}
+.brand-logo{width:34px;height:34px;fill:none;flex:none}
+.brand-logo .bl-star rect{stroke:var(--accent);stroke-width:3;stroke-linejoin:round}
+.brand-logo .bl-h{stroke:var(--text);stroke-width:6.5}
+.brand-logo .bl-d{stroke:var(--ornament);stroke-width:6.5}
+.lang-switch{display:flex;align-items:center;gap:.15rem;font-size:.88rem}
+.lang-switch a,.lang-current{display:inline-flex;align-items:center;justify-content:center;min-width:2.25rem;min-height:2.25rem;padding:0 .45rem;border-radius:6px;text-decoration:none}
+.lang-switch a{color:var(--muted)}
+.lang-switch a:hover{color:var(--text);background:var(--accent-soft)}
+.lang-current{color:var(--text);font-weight:600;box-shadow:inset 0 -2px 0 var(--ornament)}
+.menu-toggle{display:none}
+.site-menu{display:flex;align-items:center;gap:1.25rem;margin-inline-start:auto}
+.nav-links{display:flex;gap:.25rem}
+.nav-links a{display:block;padding:.45rem .7rem;border-radius:6px;color:var(--muted);text-decoration:none;font-size:.95rem}
+.nav-links a:hover,.nav-links a[aria-current="true"]{color:var(--text);background:var(--accent-soft)}
+.theme-switch{display:none;border:1px solid var(--line-strong);border-radius:8px;padding:2px;gap:2px}
+.js .theme-switch{display:flex}
+.theme-switch button{display:inline-flex;align-items:center;gap:.35rem;min-width:2.1rem;min-height:2.1rem;justify-content:center;border:0;background:none;
+  color:var(--muted);border-radius:6px;cursor:pointer;font:inherit;font-size:.82rem;padding:0 .4rem}
+.theme-switch button:hover{color:var(--text)}
+.theme-switch button[aria-pressed="true"]{background:var(--accent-soft);color:var(--text)}
+.theme-switch svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round}
+.theme-switch svg .fill{fill:currentColor;stroke:none}
+.theme-txt{display:none}
+
+.lang-suggest{background:var(--surface-2);border-block-end:1px solid var(--line);font-size:.92rem}
+.lang-suggest-row{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:.55rem}
+.lang-suggest-close{border:1px solid var(--line-strong);background:none;color:var(--text);border-radius:6px;padding:.3rem .7rem;font:inherit;font-size:.85rem;cursor:pointer}
+
+/* ---------- Boutons ---------- */
+.btn{display:inline-flex;align-items:center;gap:.55rem;min-height:2.9rem;padding:.7rem 1.25rem;border-radius:10px;font-weight:600;text-decoration:none;
+  border:1px solid transparent;transition:background-color .2s,border-color .2s,color .2s}
+.btn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.btn-primary{background:var(--accent);color:var(--accent-ink)}
+.btn-primary:hover{background:color-mix(in srgb,var(--accent) 86%,var(--text))}
+.btn-ghost{border-color:var(--line-strong);color:var(--text)}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;overflow:hidden;padding-block:clamp(3.5rem,8vw,6.5rem) clamp(3rem,6vw,5rem);border-block-end:1px solid var(--line)}
+.hero-pattern{position:absolute;inset:0;opacity:var(--pattern-opacity);pointer-events:none;
+  background-image:url("/assets/zellige.svg");background-size:96px 96px;
+  -webkit-mask-image:radial-gradient(ellipse 70% 90% at 85% 40%,#000 0%,transparent 70%);mask-image:radial-gradient(ellipse 70% 90% at 85% 40%,#000 0%,transparent 70%)}
+[dir="rtl"] .hero-pattern{-webkit-mask-image:radial-gradient(ellipse 70% 90% at 15% 40%,#000 0%,transparent 70%);mask-image:radial-gradient(ellipse 70% 90% at 15% 40%,#000 0%,transparent 70%)}
+.hero-grid{position:relative;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(2rem,5vw,4rem);align-items:center}
+.hero-kicker{color:var(--accent);font-weight:600;font-size:.98rem;margin-block-end:.9rem}
+.hero-name{font-size:clamp(2.9rem,7.5vw,5.2rem);line-height:1;letter-spacing:-.01em;margin-block-end:1.4rem}
+.hero-last{color:var(--gold-text)}
+[dir="rtl"] .hero-name{line-height:1.3}
+.hero-latin{margin-block:-.6rem 1.3rem;color:var(--muted);font-size:1.05rem;font-weight:600}
+[dir="rtl"] .hero-latin{text-align:right}
+.hero-lead{max-width:60ch;font-size:clamp(1.05rem,1.6vw,1.18rem);color:var(--text)}
+.hero-lead strong{font-weight:600}
+.hero-avail{display:flex;align-items:center;gap:.6rem;margin-block:1.25rem 1.75rem;color:var(--muted);font-size:.97rem}
+.dot{flex:none;width:9px;height:9px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--accent-soft)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.hero-links{display:flex;flex-wrap:wrap;gap:1.25rem;margin-block-start:1.25rem;font-size:.95rem}
+.hero-photo{justify-self:center;width:min(100%,380px);margin:0}
+.hero-photo svg{display:block;width:100%;height:auto;overflow:visible}
+.hero-photo .arch-bg{fill:var(--surface-2)}
+.hero-photo .arch-glow{fill:var(--accent);opacity:.14}
+.hero-photo .arch-line{fill:none;stroke:var(--ornament);stroke-width:1.6}
+.hero-photo .arch-star rect{fill:var(--ornament);stroke:var(--bg);stroke-width:3}
+.announce{display:inline-flex;flex-wrap:wrap;align-items:center;gap:.4rem .7rem;padding:.4rem .9rem .4rem .45rem;margin-block-end:1.3rem;
+  border:1px solid var(--line-strong);border-radius:999px;background:var(--surface);font-size:.9rem;line-height:1.4}
+.announce-tag{background:var(--accent);color:var(--accent-ink);border-radius:999px;padding:.12rem .65rem;font-weight:600;font-size:.8rem}
+.announce a{font-weight:600}
+@media (prefers-reduced-motion:no-preference){
+  .hero-photo svg{animation:rise .7s .1s ease-out both}
+  @keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+  @keyframes draw{from{stroke-dashoffset:400}to{stroke-dashoffset:0}}
+}
+
+/* ---------- Chiffres ---------- */
+.metrics{background:var(--surface);border-block-end:1px solid var(--line)}
+.metrics-list{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));}
+.metrics-list li{padding:1.6rem 1.25rem;border-inline-start:1px solid var(--line)}
+.metrics-list li:first-child{border-inline-start:0;padding-inline-start:0}
+.metric-value{display:block;font-family:"Amiri",Georgia,serif;font-weight:700;font-size:clamp(1.9rem,3.6vw,2.5rem);line-height:1.1;color:var(--gold-text);direction:ltr;unicode-bidi:isolate}
+[dir="rtl"] .metric-value{text-align:right;direction:rtl}
+.metric-label{display:block;margin-block-start:.35rem;color:var(--muted);font-size:.9rem;line-height:1.45}
+
+/* ---------- Sections ---------- */
+.section{padding-block:clamp(3.5rem,8vw,6rem)}
+.section-alt{background:var(--surface);border-block:1px solid var(--line)}
+.section-head{margin-block-end:2.25rem;max-width:68ch}
+.section-head h2{font-size:clamp(1.9rem,3.6vw,2.6rem);margin-block-end:.6rem}
+.section-head h2::after{content:"";display:block;width:56px;height:12px;margin-block-start:.7rem;
+  background:url("/assets/rule.svg") no-repeat;background-size:contain}
+[dir="rtl"] .section-head h2::after{background-position:right}
+.section-head p{color:var(--muted)}
+
+/* ---------- Études de cas ---------- */
+.case{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:clamp(1.4rem,3.5vw,2.4rem);box-shadow:var(--shadow);margin-block-end:1.75rem;
+  border-inline-start:3px solid var(--accent)}
+.case-org{font-weight:600;font-size:1.05rem}
+.case-sub{display:flex;flex-wrap:wrap;gap:.25rem 1.1rem;color:var(--muted);font-size:.93rem;margin-block-start:.15rem}
+.case-sub span+span::before{content:"";display:inline-block;width:5px;height:5px;transform:rotate(45deg);background:var(--ornament);margin-inline-end:.75rem;vertical-align:middle;position:relative;top:-1px}
+.case-title{font-family:"Amiri",Georgia,serif;font-size:clamp(1.45rem,2.6vw,1.95rem);margin-block:1rem 1.4rem}
+.case-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(1.25rem,4vw,3rem)}
+.case h4{font-size:.95rem;font-weight:600;color:var(--accent);margin-block:0 .45rem}
+.case-context p{margin-block-end:1.25rem;color:var(--text)}
+.case-context p:last-child{margin-block-end:0}
+.star-list li{position:relative;padding-inline-start:1.5rem;margin-block-end:.7rem}
+.star-list li::before{content:"";position:absolute;inset-inline-start:.15rem;top:.62em;width:8px;height:8px;border:1.5px solid var(--ornament);transform:rotate(45deg)}
+[dir="rtl"] .star-list li::before{top:.8em}
+.star-list b{font-weight:600}
+.star-list-warn li::before{border-color:var(--warn)}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;margin-block-start:1.5rem}
+.chips li{font-size:.84rem;padding:.25rem .65rem;border:1px solid var(--line-strong);border-radius:999px;color:var(--text);background:var(--bg)}
+.case-more{margin-block-start:1.5rem;border-block-start:1px solid var(--line);padding-block-start:1rem}
+.case-more summary{cursor:pointer;font-weight:600;color:var(--accent);list-style:none;display:inline-flex;align-items:center;gap:.5rem;min-height:2.5rem}
+.case-more summary::-webkit-details-marker{display:none}
+.case-more summary::before{content:"";width:9px;height:9px;border-inline-end:2px solid currentColor;border-block-end:2px solid currentColor;transform:rotate(-45deg);transition:transform .2s}
+[dir="rtl"] .case-more summary::before{transform:rotate(45deg)}
+.case-more[open] summary::before{transform:rotate(45deg)}
+.case-more-body{padding-block-start:1rem}
+.case-more-body h4{margin-block-start:1.5rem}
+.case-more-body h4:first-child{margin-block-start:0}
+.proofs li{margin-block-end:.4rem}
+.proof-label{font-weight:600}
+.proof-note{color:var(--muted)}
+.proof-note::before{content:"— "}
+.case-program{border-inline-start-color:var(--ornament)}
+.program-kicker{display:inline-block;font-size:.8rem;font-weight:600;color:var(--gold-text);border:1px solid var(--ornament-soft);border-radius:999px;padding:.1rem .65rem;margin-block-end:.8rem}
+.program-proofs{margin-block-start:1.25rem;padding-block-start:1rem;border-block-start:1px solid var(--line);color:var(--muted);font-size:.92rem}
+.program-proofs b{color:var(--text);font-weight:600}
+.program-links{margin-block-start:.9rem;display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;font-weight:600;font-size:.95rem}
+.overlap{max-width:78ch;color:var(--muted);font-size:.97rem;padding:1.1rem 1.25rem;border:1px dashed var(--line-strong);border-radius:12px}
+.overlap b{color:var(--text)}
+.overlap{margin-block-end:1.75rem}
+
+/* Diagramme */
+.diagram{margin:1.5rem 0;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:1rem}
+.diagram svg{display:block;width:100%;height:auto;max-width:640px;margin-inline:auto}
+.diagram figcaption{text-align:center;color:var(--muted);font-size:.88rem;margin-block-start:.5rem}
+.dg-links line,.dg-links path{stroke:var(--accent);stroke-width:1.5;fill:none;opacity:.55}
+.dg-links .dashed{stroke-dasharray:5 5}
+.dg-box rect{fill:var(--surface);stroke:var(--accent);stroke-width:1.5}
+.dg-critic rect{stroke:var(--ornament)}
+.dg-mem rect{stroke:var(--line-strong);stroke-dasharray:4 4}
+.dg-hub rect{fill:var(--surface);stroke:var(--ornament);stroke-width:1.5}
+.dg-hub circle{fill:var(--surface);stroke:var(--ornament-soft)}
+.dg-label{font-family:"Plex",system-ui,sans-serif;font-size:14px;font-weight:600;fill:var(--text);text-anchor:middle}
+.dg-role{font-family:"Plex",system-ui,sans-serif;font-size:11.5px;fill:var(--muted);text-anchor:middle}
+
+/* ---------- Cartes ---------- */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:1.1rem}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:1.4rem}
+.section:not(.section-alt) .card{background:var(--surface)}
+.card h3{font-size:1.08rem;font-weight:600;margin-block:.35rem .15rem}
+.card p{color:var(--muted);font-size:.95rem}
+.card-tag{color:var(--gold-text)!important;font-weight:600;font-size:.85rem!important}
+.card-link{margin-block-start:.8rem;font-size:.92rem!important;font-weight:600}
+.card-date{font-size:.88rem!important;margin-block-end:.6rem}
+
+/* ---------- Compétences ---------- */
+.skill-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem 3rem}
+.skill-group h3{font-size:1.05rem;font-weight:600}
+.skill-note{color:var(--muted);font-weight:400;font-size:.9rem}
+.skill-note::before{content:"· "}
+.skill-group .chips{margin-block-start:.8rem}
+.lang-list{margin-block-start:.8rem;display:grid;gap:.4rem}
+.lang-list span{color:var(--muted)}
+
+/* ---------- Parcours ---------- */
+.bg-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(2rem,5vw,4rem)}
+.edu-wrap{max-width:52rem}
+.timeline{position:relative;padding-inline-start:1.6rem}
+.timeline::before{content:"";position:absolute;inset-inline-start:5px;top:.5rem;bottom:.5rem;width:1px;background:var(--line-strong)}
+.timeline li{position:relative;margin-block-end:1.75rem}
+.timeline li::before{content:"";position:absolute;inset-inline-start:calc(-1.6rem + 1px);top:.45rem;width:9px;height:9px;background:var(--bg);border:1.5px solid var(--ornament);transform:rotate(45deg)}
+.timeline h3{font-size:1.05rem;font-weight:600;margin-block:.2rem}
+.timeline p{color:var(--muted);font-size:.95rem}
+.tl-meta{display:flex;flex-wrap:wrap;gap:.2rem 1rem;color:var(--accent)!important;font-size:.88rem!important;font-weight:600}
+.trainings li{padding-block:.9rem;border-block-end:1px solid var(--line)}
+.trainings li:first-child{padding-block-start:0}
+.trainings h3{font-size:1rem;font-weight:600}
+.trainings p{display:flex;flex-wrap:wrap;gap:.2rem 1rem;color:var(--muted);font-size:.9rem}
+.trainings .cert-kind{margin-block-start:.2rem;color:var(--text);font-size:.88rem}
+[dir="rtl"] .cert-kind em{font-style:normal}
+.note-badge{display:inline-block!important;margin-block-start:.4rem;font-size:.8rem!important;color:var(--accent)!important;border:1px solid currentColor;border-radius:999px;padding:.05rem .6rem}
+.exam-badge{display:inline-block!important;margin-block-start:.4rem;font-size:.8rem!important;color:var(--warn)!important;border:1px solid currentColor;border-radius:999px;padding:.05rem .6rem}
+
+/* ---------- À propos ---------- */
+.about-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(2rem,5vw,4rem);align-items:start}
+.about-p{max-width:62ch;margin-block-end:1rem}
+.principles{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:1.5rem}
+.principles h3{font-family:"Amiri",Georgia,serif;font-size:1.35rem;margin-block-end:1rem}
+.principles li{padding-block:.75rem;border-block-start:1px solid var(--line)}
+.principles b{display:block;font-weight:600}
+.principles span{color:var(--muted);font-size:.95rem}
+
+/* ---------- Contact ---------- */
+.contact-grid{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3rem;align-items:center}
+.contact-list{margin:0;display:grid;gap:.9rem}
+.contact-list>div{display:grid;grid-template-columns:8.5rem minmax(0,1fr);gap:1rem;align-items:baseline}
+.contact-list dt{color:var(--muted);font-size:.92rem}
+.contact-list dd{margin:0;font-weight:600;overflow-wrap:anywhere}
+.copy-btn{margin-inline-start:.5rem;border:1px solid var(--line-strong);background:none;color:var(--text);border-radius:6px;padding:.2rem .6rem;font:inherit;font-size:.82rem;font-weight:400;cursor:pointer;min-height:2rem}
+.copy-btn:hover{border-color:var(--accent);color:var(--accent)}
+.copy-status{min-height:1.5em;margin-block-start:.75rem;color:var(--accent);font-size:.92rem}
+.qr{margin:0;text-align:center}
+.qr img{display:block;background:#fff;padding:10px;border-radius:12px;border:1px solid var(--line)}
+.qr figcaption{margin-block-start:.6rem;font-size:.85rem;color:var(--muted)}
+
+/* ---------- Pied de page ---------- */
+.site-footer{border-block-start:1px solid var(--line);padding-block:2rem;color:var(--muted);font-size:.9rem}
+.footer-row{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem 1.5rem}
+.footer-row p:last-child{display:flex;gap:1.25rem;margin-inline-start:auto}
+.footer-star{width:22px;height:22px;fill:none;stroke-width:1.6}
+.footer-star rect:first-child{stroke:var(--accent)}
+.footer-star rect:last-child{stroke:var(--ornament)}
+
+/* ---------- Page 404 ---------- */
+.nf{min-height:70vh;display:grid;place-items:center;text-align:center;padding-block:4rem}
+.nf h1{font-size:clamp(2.2rem,6vw,3.5rem);margin-block-end:1rem}
+.nf p{color:var(--muted);margin-block-end:.5rem}
+.nf-star{width:48px!important;height:48px!important;margin-block-end:1rem}
+.nf ul{display:flex;flex-wrap:wrap;gap:1.5rem;justify-content:center;margin-block-start:1.5rem}
+
+/* ---------- Responsive ---------- */
+/* Compétences par domaine, avec repère du lieu d'usage */
+.skill-legend{display:flex;flex-wrap:wrap;gap:.5rem .7rem;margin:0 0 1.8rem;padding:0;list-style:none}
+.skill-legend a{display:inline-flex;align-items:center;gap:.45rem;padding:.4rem .8rem;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--text);text-decoration:none;font-size:.9rem}
+.skill-legend a:hover{border-color:var(--accent)}
+.skill-legend a span:not(.mk){color:var(--muted)}
+.skill-domains{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:1.1rem}
+.skill-domain{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:1.2rem 1.25rem 1.3rem}
+.skill-domain h3{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:1.05rem;font-weight:600;margin:0 0 .9rem}
+.skill-count{font-size:.8rem;font-weight:600;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:.05rem .55rem}
+.chips-marked li{display:inline-flex;align-items:center;gap:.45rem}
+.mk{display:inline-block;flex:none;width:.62rem;height:.62rem}
+.mk-prod{background:var(--accent);border-radius:50%}
+.mk-comp{background:var(--ornament);transform:rotate(45deg);width:.55rem;height:.55rem}
+.mk-lab{background:#B5523B;border-radius:2px}
+.mk-cours{border:2px solid var(--muted);border-radius:50%;box-sizing:border-box}
+:root[data-theme="dark"] .mk-lab{background:#E08A72}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .mk-lab{background:#E08A72}}
+
+/* Bandeau des organisations, logos des certificats */
+.logo-band{padding-block:clamp(2.2rem,5vw,3.2rem);border-block-end:1px solid var(--line)}
+.logo-band-title{font-size:clamp(1.3rem,2.4vw,1.6rem);margin:0 0 .3rem}
+.logo-band-intro{color:var(--muted);margin:0 0 1.4rem}
+.logo-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,170px),1fr));gap:.9rem}
+.logo-list a{display:flex;flex-direction:column;gap:.25rem;height:100%;padding:.75rem;border:1px solid var(--line);border-radius:14px;background:var(--surface);color:var(--text);text-decoration:none;transition:border-color .2s,transform .2s}
+.logo-list a:hover{border-color:var(--accent);transform:translateY(-2px)}
+.logo-tile{display:flex;align-items:center;justify-content:center;height:72px;margin-block-end:.35rem;background:#fff;border-radius:10px;padding:.5rem .7rem}
+.logo-tile img{display:block;max-width:100%;max-height:52px;width:auto;height:auto}
+.logo-name{font-weight:600;font-size:.92rem;line-height:1.3}
+.logo-role{color:var(--muted);font-size:.84rem;line-height:1.35}
+.trainings li.has-logo{position:relative;padding-inline-start:4.6rem;min-height:3.6rem}
+.cert-logo{position:absolute;inset-inline-start:0;top:.85rem;display:flex;align-items:center;justify-content:center;width:3.6rem;height:2.6rem;background:#fff;border:1px solid var(--line);border-radius:8px;padding:.25rem}
+.cert-logo img{display:block;max-width:100%;max-height:100%;width:auto;height:auto}
+
+.trainings .cert-docs{display:flex;flex-wrap:wrap;gap:.3rem 1rem;margin-block-start:.35rem;font-size:.88rem}
+.trainings .cert-docs a{font-weight:600}
+.trainings .cert-docs a::after{content:" ↗";font-weight:400}
+/* Galerie, photo À propos, formulaire */
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:1rem}
+.gallery figure{margin:0;height:100%;display:flex;flex-direction:column;background:var(--bg);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.gallery a{display:block}
+.gallery img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;transition:transform .35s ease}
+.gallery img.pos-top{object-position:50% 22%}
+.gallery img.pos-mid{object-position:50% 45%}
+.gallery a:hover img{transform:scale(1.03)}
+.gallery figcaption{padding:.7rem .9rem .85rem;font-size:.88rem;color:var(--muted);line-height:1.45}
+.about-photo{margin:1.6rem 0 0;max-width:330px}
+.about-photo img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:72% 55%;border-radius:14px;border:1px solid var(--line)}
+.contact-form{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem 1.25rem;margin-block-start:.5rem;
+  background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:clamp(1.2rem,3vw,2rem)}
+.contact-form .form-title{grid-column:1/-1;font-family:"Amiri",Georgia,serif;font-size:1.35rem;margin:0}
+.contact-form .field{display:flex;flex-direction:column;gap:.35rem;margin:0}
+.contact-form .field-full{grid-column:1/-1}
+.contact-form label{font-weight:600;font-size:.92rem}
+.contact-form input,.contact-form select,.contact-form textarea{font:inherit;color:var(--text);background:var(--surface);border:1px solid var(--line-strong);
+  border-radius:10px;padding:.65rem .85rem;min-height:2.9rem;width:100%;box-sizing:border-box}
+.contact-form textarea{min-height:9rem;resize:vertical}
+.contact-form input:focus-visible,.contact-form select:focus-visible,.contact-form textarea:focus-visible{border-color:var(--accent)}
+.form-foot{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem 1.25rem;margin:0}
+.form-privacy{color:var(--muted);font-size:.88rem}
+.form-status{margin:0;font-weight:600}
+.form-status.is-error{color:#B4232A}
+:root[data-theme="dark"] .form-status.is-error{color:#FF9B93}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .form-status.is-error{color:#FF9B93}}
+.contact-form .hp{display:none}
+.footer-logo{width:26px;height:26px}
+@media (max-width:640px){.contact-form{grid-template-columns:minmax(0,1fr)}}
+
+@media (max-width:960px){
+  .metrics-list{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .metrics-list li:nth-child(3){border-inline-start:0;padding-inline-start:0}
+  .metrics-list li:nth-child(n+3){border-block-start:1px solid var(--line)}
+}
+@media (max-width:860px){
+  .menu-toggle{display:inline-flex;align-items:center;justify-content:center;width:2.75rem;height:2.75rem;border:1px solid var(--line-strong);background:none;color:var(--text);border-radius:8px;cursor:pointer}
+  .menu-toggle svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+  .site-menu{display:none;position:absolute;inset-inline:0;top:100%;flex-direction:column;align-items:stretch;gap:1rem;margin:0;
+    padding:1rem clamp(16px,4vw,32px) 1.25rem;background:var(--bg);border-block-end:1px solid var(--line);box-shadow:var(--shadow)}
+  .site-menu.open{display:flex}
+  .no-js .site-menu{display:flex;position:static;box-shadow:none;border:0;padding-inline:0;flex-basis:100%}
+  .no-js .menu-toggle{display:none}
+  .lang-switch{order:1;margin-inline-start:auto}
+  .menu-toggle{order:2}
+  .site-menu{order:3}
+  .nav-links{flex-direction:column}
+  .nav-links a{padding:.75rem .5rem;font-size:1rem}
+  .theme-switch{align-self:flex-start}
+  .theme-txt{display:inline}
+  .header-row{flex-wrap:nowrap;position:relative;gap:.5rem}
+  .no-js .header-row{flex-wrap:wrap}
+  .brand{min-width:0;flex:0 1 auto}
+  .brand span{display:block;overflow:hidden;text-overflow:ellipsis}
+  .lang-switch a,.lang-current{min-width:2rem;padding:0 .3rem}
+  .menu-toggle{flex:none}
+  .hero-grid,.case-grid,.bg-grid,.about-grid,.skill-grid{grid-template-columns:minmax(0,1fr)}
+  .hero-photo{order:-1;width:min(52vw,200px);justify-self:start}
+  .announce{border-radius:14px}
+  .contact-grid{grid-template-columns:minmax(0,1fr)}
+  .qr{justify-self:start}
+}
+@media (max-width:520px){
+  .metrics-list{grid-template-columns:minmax(0,1fr)}
+  .metrics-list li{border-inline-start:0!important;padding-inline-start:0!important;border-block-start:1px solid var(--line)}
+  .metrics-list li:first-child{border-block-start:0}
+  .contact-list>div{grid-template-columns:minmax(0,1fr);gap:.1rem}
+  .footer-row p:last-child{margin-inline-start:0}
+  .brand span{font-size:1.1rem}
+}
+
+@media (max-width:380px){
+  .brand{gap:.4rem}
+  .brand span{font-size:1rem}
+  .brand-logo{width:28px;height:28px}
+}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none!important;animation:none!important}
+}
+
+@media print{
+  .site-header,.lang-suggest,.hero-photo,.announce,.contact-form,.gallery,#gallery,.hero-pattern,.hero-actions,.qr,.copy-btn,.skip-link,.site-footer p:last-child{display:none!important}
+  :root{--bg:#fff;--surface:#fff;--surface-2:#fff;--text:#000;--muted:#333;--line:#ccc;--line-strong:#999;--accent:#0A6B64;--gold-text:#5c4004}
+  .case-more>*{display:block}
+  .case,.card{box-shadow:none;break-inside:avoid}
+  a[href^="http"]::after{content:" (" attr(href) ")";font-size:.8em;color:#555}
+}
+.trainings li.has-logo:first-child .cert-logo{top:0}
+
+/* Performance : le navigateur ne calcule pas la mise en page des sections hors écran avant qu'on s'en approche */
+main > section.section:not(#background){content-visibility:auto;contain-intrinsic-size:auto 1200px}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"ProfilePage","@id":"https://haithamdhaimiportfolio.netlify.app/#page","url":"https://haithamdhaimiportfolio.netlify.app/","name":"Haitham Dhaimi — Élève ingénieur en IA, data et ingénierie digitale","description":"Haitham Dhaimi, élève ingénieur en IA et ingénierie digitale à SUPTECH-SANTÉ (Mohammedia, Maroc). Système multi-agents d'IA mis en production sur Azure, Huawei Seeds for the Future, NASA Space Apps Challenge 2026, stage en environnement réglementé chez Promopharm (groupe Hikma). Projets, CV et contact.","inLanguage":"fr","dateModified":"2026-12-11T09:00:00+01:00","isPartOf":{"@id":"https://haithamdhaimiportfolio.netlify.app/#website"},"mainEntity":{"@id":"https://haithamdhaimiportfolio.netlify.app/#person"}},{"@type":"Person","@id":"https://haithamdhaimiportfolio.netlify.app/#person","name":"Haitham Dhaimi","alternateName":["Haitham DHAIMI","Dhaimi Haitham","DHAIMI Haitham","هيثم الدهيمي","الدهيمي هيثم"],"givenName":"Haitham","familyName":"Dhaimi","url":"https://haithamdhaimiportfolio.netlify.app/","image":"https://haithamdhaimiportfolio.netlify.app/assets/og-fr.png","jobTitle":"Élève ingénieur en IA et ingénierie digitale","email":"mailto:dhaimihaithambusiness@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Casablanca","addressCountry":"MA"},"affiliation":{"@type":"CollegeOrUniversity","name":"SUPTECH-SANTÉ","parentOrganization":{"@type":"CollegeOrUniversity","name":"Université Internationale Bleue"},"address":{"@type":"PostalAddress","addressLocality":"Mohammedia","addressCountry":"MA"}},"alumniOf":{"@type":"HighSchool","name":"Lycée Alexandre"},"knowsAbout":["Intelligence artificielle","Science des données","IA générative","Systèmes multi-agents","Microsoft AutoGen","Microsoft Azure","Santé numérique","Contrôle qualité pharmaceutique","HPLC","Bonnes pratiques de fabrication (BPF/GMP)","Python","FastAPI","Docker","Cloud computing","5G","Traitement d'image médicale","Explicabilité de l'IA (XAI)","IA générative appliquée (Gemini)","React","ESP32"],"memberOf":{"@type":"Organization","name":"AMIIA — Association Marocaine pour l'Innovation en Intelligence Artificielle"},"knowsLanguage":["ar","fr","en"],"sameAs":["https://www.linkedin.com/in/haitham-dhaimi","https://github.com/HaithamSD01"]},{"@type":"WebSite","@id":"https://haithamdhaimiportfolio.netlify.app/#website","url":"https://haithamdhaimiportfolio.netlify.app/","name":"Haitham Dhaimi","inLanguage":["fr","en","ar"],"publisher":{"@id":"https://haithamdhaimiportfolio.netlify.app/#person"}}]}</script>
 </head>
 <body id="top">
 <a class="skip-link" href="#main">Aller au contenu</a>
@@ -61,10 +496,10 @@
     <div class="site-menu" id="site-menu">
       <nav aria-label="Navigation principale">
         <ul class="nav-links">
+          <li><a href="#background">Parcours</a></li>
           <li><a href="#experience">Expériences</a></li>
           <li><a href="#projects">Projets</a></li>
           <li><a href="#skills">Compétences</a></li>
-          <li><a href="#background">Parcours</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
@@ -157,6 +592,37 @@
   </div>
 </section>
 
+<section class="section section-alt" id="background" aria-labelledby="edu-title">
+  <div class="wrap">
+    <header class="section-head">
+      <h2 id="edu-title">Études</h2>
+    </header>
+    <div class="edu-wrap">
+      <ol class="timeline">
+        
+        <li>
+          <p class="tl-meta"><span>SUPTECH-SANTÉ, Université Internationale Bleue — Mohammedia</span><span>2025 – 2028</span></p>
+          <h3>Cycle ingénieur, Génie Digital et Intelligence Artificielle en Santé</h3>
+          <p>Actuellement en 2<sup>e</sup> année. Major de promotion GDIAS 2025-26 (1<sup>er</sup>, moyenne 16,87/20). Cours validés : bases de données, traitement du signal, physiologie. En cours : machine learning, data mining appliqué au médical, traitement d'image médicale, imagerie médicale.</p>
+        </li>
+        
+        <li>
+          <p class="tl-meta"><span>SUPTECH-SANTÉ — Mohammedia</span><span>2023 – 2025</span></p>
+          <h3>Classes préparatoires intégrées</h3>
+          <p>Mathématiques, physique et sciences de l'ingénieur. Rang 2<sup>e</sup>/174 (2023-24), puis 3<sup>e</sup>/163 (2024-25).</p>
+        </li>
+        
+        <li>
+          <p class="tl-meta"><span>Lycée Alexandre — Casablanca</span><span>2022 – 2023</span></p>
+          <h3>Baccalauréat sciences physiques et chimie</h3>
+          <p>Mention très bien.</p>
+        </li>
+        
+      </ol>
+    </div>
+  </div>
+</section>
+
 <section class="logo-band" aria-labelledby="logos-title">
   <div class="wrap">
     <h2 id="logos-title" class="logo-band-title">Organisations de mon parcours</h2>
@@ -170,7 +636,7 @@
       <li><a href="#involvement"><span class="logo-tile"><img src="/assets/img/logos/amiia.webp" width="210" height="120" alt="" loading="lazy" decoding="async"></span><span class="logo-name">AMIIA</span><span class="logo-role">Membre actif depuis 2026</span></a></li>
       <li><a href="#involvement"><span class="logo-tile"><img src="/assets/img/logos/aiesec.webp" width="420" height="60" alt="" loading="lazy" decoding="async"></span><span class="logo-name">AIESEC Mohammedia</span><span class="logo-role">Vice-président Outgoing Global Talent, 2025 – 2026</span></a></li>
       <li><a href="#projects"><span class="logo-tile"><img src="/assets/img/logos/rally.webp" width="168" height="120" alt="" loading="lazy" decoding="async"></span><span class="logo-name">RallyIA Future Lab</span><span class="logo-role">3e prix e-Gouvernement, 2026</span></a></li>
-      <li><a href="#background"><span class="logo-tile"><img src="/assets/img/logos/ictacademy.webp" width="125" height="120" alt="" loading="lazy" decoding="async"></span><span class="logo-name">Huawei ICT Academy</span><span class="logo-role">Cours Digital Power, AI Basic et IA en santé</span></a></li>
+      <li><a href="#certifications"><span class="logo-tile"><img src="/assets/img/logos/ictacademy.webp" width="125" height="120" alt="" loading="lazy" decoding="async"></span><span class="logo-name">Huawei ICT Academy</span><span class="logo-role">Cours Digital Power, AI Basic et IA en santé</span></a></li>
       <li><a href="#background"><span class="logo-tile"><img src="/assets/img/logos/uib.webp" width="420" height="86" alt="" loading="lazy" decoding="async"></span><span class="logo-name">Université Internationale Bleue</span><span class="logo-role">SUPTECH SANTÉ : classes préparatoires intégrées et cycle ingénieur, 2023 – 2028</span></a></li>
       
     </ul>
@@ -496,35 +962,8 @@
   </div>
 </section>
 
-<section class="section section-alt" id="background" aria-labelledby="edu-title">
-  <div class="wrap bg-grid">
-    <div>
-      <header class="section-head">
-        <h2 id="edu-title">Études</h2>
-      </header>
-      <ol class="timeline">
-        
-        <li>
-          <p class="tl-meta"><span>SUPTECH-SANTÉ, Université Internationale Bleue — Mohammedia</span><span>2025 – 2028</span></p>
-          <h3>Cycle ingénieur, Génie Digital et Intelligence Artificielle en Santé</h3>
-          <p>Actuellement en 2<sup>e</sup> année. Major de promotion GDIAS 2025-26 (1<sup>er</sup>, moyenne 16,87/20). Cours validés : bases de données, traitement du signal, physiologie. En cours : machine learning, data mining appliqué au médical, traitement d'image médicale, imagerie médicale.</p>
-        </li>
-        
-        <li>
-          <p class="tl-meta"><span>SUPTECH-SANTÉ — Mohammedia</span><span>2023 – 2025</span></p>
-          <h3>Classes préparatoires intégrées</h3>
-          <p>Mathématiques, physique et sciences de l'ingénieur. Rang 2<sup>e</sup>/174 (2023-24), puis 3<sup>e</sup>/163 (2024-25).</p>
-        </li>
-        
-        <li>
-          <p class="tl-meta"><span>Lycée Alexandre — Casablanca</span><span>2022 – 2023</span></p>
-          <h3>Baccalauréat sciences physiques et chimie</h3>
-          <p>Mention très bien.</p>
-        </li>
-        
-      </ol>
-    </div>
-    <div>
+<section class="section section-alt" id="certifications" aria-labelledby="train-title">
+  <div class="wrap">
       <header class="section-head">
         <h2 id="train-title">Certificats</h2>
         <p>Chaque certificat porte sa nature en italique : participation, cours ou formation. Quand je passerai un examen officiel (CompTIA, AWS, HCIA), la certification apparaîtra ici avec son lien de vérification.</p>
@@ -642,7 +1081,6 @@
         </li>
         
       </ul>
-    </div>
   </div>
 </section>
 
@@ -800,7 +1238,7 @@
 <footer class="site-footer">
   <div class="wrap footer-row">
     <svg class="brand-logo footer-logo" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><g class="bl-star"><rect x="20" y="20" width="60" height="60"/><rect x="20" y="20" width="60" height="60" transform="rotate(45 50 50)"/></g><path class="bl-h" d="M33 35V65M33 50H49M49 35V65"/><path class="bl-d" d="M49 37.75h6a12.25 12.25 0 0 1 0 24.5h-6"/></svg>
-    <p>© 2026 Haitham Dhaimi. Dernière mise à jour : 5 décembre 2026.</p>
+    <p>© 2026 Haitham Dhaimi. Dernière mise à jour : 11 décembre 2026.</p>
     <p><a href="https://github.com/HaithamSD01/portfolio" rel="noopener" target="_blank">Code source du site<span class="sr-only"> (nouvel onglet)</span></a> <a href="#top">Revenir en haut</a></p>
   </div>
 </footer>

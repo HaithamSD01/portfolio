@@ -196,7 +196,7 @@ def jsonld(site, c, page_url):
             "name": c["meta"]["title"],
             "description": c["meta"]["description"],
             "inLanguage": c["lang"],
-            "dateModified": site["date_modified"],
+            "dateModified": f"{site['date_modified']}T09:00:00+01:00",  # Google veut une date ISO 8601 complète (heure + fuseau)
             "isPartOf": {"@id": f"{base}/#website"},
             "mainEntity": {"@id": person_id},
         },
@@ -253,11 +253,11 @@ def sitemap(site):
     )
 
 
-def headers(script_hash):
+def headers(script_hash, style_hash):
     csp = (
         "default-src 'self'; "
         f"script-src 'self' 'sha256-{script_hash}'; "
-        "style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; "
+        f"style-src 'self' 'sha256-{style_hash}'; img-src 'self' data:; font-src 'self'; connect-src 'self'; "
         "object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; "
         "upgrade-insecure-requests"
     )
@@ -318,6 +318,14 @@ def build(make_og=False):
     css_v = short_hash((ASSETS / "style.css").read_bytes())
     js_v = short_hash((ASSETS / "main.js").read_bytes())
     script_hash = base64.b64encode(hashlib.sha256(THEME_SCRIPT.encode()).digest()).decode()
+    # Performance : la feuille de style est intégrée dans la page (<style>) pour éviter un aller-retour
+    # réseau qui bloque l'affichage. Les chemins relatifs sont rendus absolus, et l'empreinte
+    # SHA-256 du contenu est autorisée dans la CSP (style-src).
+    css_inline = ((ASSETS / "style.css").read_text(encoding="utf-8")
+                  .replace("url(fonts/", "url(/assets/fonts/")
+                  .replace('url("zellige.svg")', 'url("/assets/zellige.svg")')
+                  .replace('url("rule.svg")', 'url("/assets/rule.svg")'))
+    style_hash = base64.b64encode(hashlib.sha256(css_inline.encode("utf-8")).digest()).decode()
 
     env = Environment(loader=FileSystemLoader(SRC / "templates"), autoescape=True,
                       undefined=StrictUndefined, trim_blocks=False, lstrip_blocks=False)
@@ -337,6 +345,7 @@ def build(make_og=False):
             preload_font="ibm-plex-sans-arabic-arabic-400-normal.woff2" if code == "ar"
             else "ibm-plex-sans-latin-400-normal.woff2",
             css_v=css_v,
+            css_inline=Markup(css_inline),
             js_v=js_v,
             jsonld=jsonld(site, c, page_url),
             cv_main=site["cv"][main_cv_lang],
@@ -354,7 +363,7 @@ def build(make_og=False):
 
     write(OUT / "sitemap.xml", sitemap(site))
     write(OUT / "robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {site['base_url']}/sitemap.xml\n")
-    write(OUT / "_headers", headers(script_hash))
+    write(OUT / "_headers", headers(script_hash, style_hash))
     # Lu par Netlify aussi en dépôt manuel (glisser-déposer), contrairement à netlify.toml.
     write(OUT / "_redirects", "/fr/*  /:splat  301\n")
     write(OUT / "site.webmanifest", json.dumps({

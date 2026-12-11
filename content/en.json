@@ -35,7 +35,7 @@
     "copy_fail": "Couldn't copy, the address is shown next to it.",
     "suggest_dismiss": "Close",
     "details_more": "Read the full case study",
-    "updated": "Last updated: 5 December 2026",
+    "updated": "Last updated: 11 December 2026",
     "source": "Site source code",
     "back_top": "Back to top",
     "new_tab": "(opens in a new tab)",
@@ -980,7 +980,7 @@
         "h": 120,
         "name": "Huawei ICT Academy",
         "role": "Digital Power, AI Basic and AI in healthcare courses",
-        "href": "#background"
+        "href": "#certifications"
       },
       {
         "logo": "uib",

@@ -247,6 +247,7 @@ abbr{text-decoration:none}
 
 /* ---------- Parcours ---------- */
 .bg-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(2rem,5vw,4rem)}
+.edu-wrap{max-width:52rem}
 .timeline{position:relative;padding-inline-start:1.6rem}
 .timeline::before{content:"";position:absolute;inset-inline-start:5px;top:.5rem;bottom:.5rem;width:1px;background:var(--line-strong)}
 .timeline li{position:relative;margin-block-end:1.75rem}
@@ -428,3 +429,6 @@ abbr{text-decoration:none}
   a[href^="http"]::after{content:" (" attr(href) ")";font-size:.8em;color:#555}
 }
 .trainings li.has-logo:first-child .cert-logo{top:0}
+
+/* Performance : le navigateur ne calcule pas la mise en page des sections hors écran avant qu'on s'en approche */
+main > section.section:not(#background){content-visibility:auto;contain-intrinsic-size:auto 1200px}
