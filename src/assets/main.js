@@ -171,3 +171,16 @@
     });
   }
 })();
+
+/* Vidéos des projets : l'image d'aperçu n'est chargée qu'à l'approche de la vidéo,
+   pour ne pas ralentir le premier affichage de la page. */
+(function () {
+  var vids = document.querySelectorAll('video[data-poster]');
+  if (!vids.length) return;
+  function show(v) { v.poster = v.getAttribute('data-poster'); v.removeAttribute('data-poster'); }
+  if (!('IntersectionObserver' in window)) { vids.forEach(show); return; }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) { if (e.isIntersecting) { show(e.target); io.unobserve(e.target); } });
+  }, { rootMargin: '600px 0px' });
+  vids.forEach(function (v) { io.observe(v); });
+})();

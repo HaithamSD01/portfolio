@@ -250,6 +250,9 @@ abbr{text-decoration:none}
 .program-kicker{display:inline-block;font-size:.8rem;font-weight:600;color:var(--gold-text);border:1px solid var(--ornament-soft);border-radius:999px;padding:.1rem .65rem;margin-block-end:.8rem}
 .program-proofs{margin-block-start:1.25rem;padding-block-start:1rem;border-block-start:1px solid var(--line);color:var(--muted);font-size:.92rem}
 .program-proofs b{color:var(--text);font-weight:600}
+.program-video{margin:0 0 1.4rem}
+.program-video video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:12px;border:1px solid var(--line);background:#0B121F}
+.program-video figcaption{margin-block-start:.5rem;color:var(--muted);font-size:.88rem}
 .program-links{margin-block-start:.9rem;display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;font-weight:600;font-size:.95rem}
 .overlap{max-width:78ch;color:var(--muted);font-size:.97rem;padding:1.1rem 1.25rem;border:1px dashed var(--line-strong);border-radius:12px}
 .overlap b{color:var(--text)}
@@ -476,7 +479,7 @@ abbr{text-decoration:none}
 /* Performance : le navigateur ne calcule pas la mise en page des sections hors écran avant qu'on s'en approche */
 main > section.section:not(#background){content-visibility:auto;contain-intrinsic-size:auto 1200px}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"ProfilePage","@id":"https://haithamdhaimiportfolio.netlify.app/en/#page","url":"https://haithamdhaimiportfolio.netlify.app/en/","name":"Haitham Dhaimi — Engineering student in AI, data and digital engineering","description":"Haitham Dhaimi, engineering student in AI and digital engineering at SUPTECH-SANTÉ (Mohammedia, Morocco). A multi-agent AI system shipped to production on Azure, Huawei Seeds for the Future, the NASA Space Apps Challenge 2026, and an internship in a regulated environment at Promopharm (Hikma group). Projects, CV and contact.","inLanguage":"en","dateModified":"2026-12-11T09:00:00+01:00","isPartOf":{"@id":"https://haithamdhaimiportfolio.netlify.app/#website"},"mainEntity":{"@id":"https://haithamdhaimiportfolio.netlify.app/#person"}},{"@type":"Person","@id":"https://haithamdhaimiportfolio.netlify.app/#person","name":"Haitham Dhaimi","alternateName":["Haitham DHAIMI","Dhaimi Haitham","DHAIMI Haitham","هيثم الدهيمي","الدهيمي هيثم"],"givenName":"Haitham","familyName":"Dhaimi","url":"https://haithamdhaimiportfolio.netlify.app/","image":"https://haithamdhaimiportfolio.netlify.app/assets/og-fr.png","jobTitle":"Engineering student in AI and digital engineering","email":"mailto:dhaimihaithambusiness@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Casablanca","addressCountry":"MA"},"affiliation":{"@type":"CollegeOrUniversity","name":"SUPTECH-SANTÉ","parentOrganization":{"@type":"CollegeOrUniversity","name":"Université Internationale Bleue"},"address":{"@type":"PostalAddress","addressLocality":"Mohammedia","addressCountry":"MA"}},"alumniOf":{"@type":"HighSchool","name":"Lycée Alexandre"},"knowsAbout":["Intelligence artificielle","Science des données","IA générative","Systèmes multi-agents","Microsoft AutoGen","Microsoft Azure","Santé numérique","Contrôle qualité pharmaceutique","HPLC","Bonnes pratiques de fabrication (BPF/GMP)","Python","FastAPI","Docker","Cloud computing","5G","Traitement d'image médicale","Explicabilité de l'IA (XAI)","IA générative appliquée (Gemini)","React","ESP32"],"memberOf":{"@type":"Organization","name":"AMIIA — Association Marocaine pour l'Innovation en Intelligence Artificielle"},"knowsLanguage":["ar","fr","en"],"sameAs":["https://www.linkedin.com/in/haitham-dhaimi","https://github.com/HaithamSD01"]},{"@type":"WebSite","@id":"https://haithamdhaimiportfolio.netlify.app/#website","url":"https://haithamdhaimiportfolio.netlify.app/","name":"Haitham Dhaimi","inLanguage":["fr","en","ar"],"publisher":{"@id":"https://haithamdhaimiportfolio.netlify.app/#person"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"ProfilePage","@id":"https://haithamdhaimiportfolio.netlify.app/en/#page","url":"https://haithamdhaimiportfolio.netlify.app/en/","name":"Haitham Dhaimi — Engineering student in AI, data and digital engineering","description":"Haitham Dhaimi, engineering student in AI and digital engineering at SUPTECH-SANTÉ (Mohammedia, Morocco). A multi-agent AI system shipped to production on Azure, Huawei Seeds for the Future, the NASA Space Apps Challenge 2026, and an internship in a regulated environment at Promopharm (Hikma group). Projects, CV and contact.","inLanguage":"en","dateModified":"2026-12-26T09:00:00+01:00","isPartOf":{"@id":"https://haithamdhaimiportfolio.netlify.app/#website"},"mainEntity":{"@id":"https://haithamdhaimiportfolio.netlify.app/#person"}},{"@type":"Person","@id":"https://haithamdhaimiportfolio.netlify.app/#person","name":"Haitham Dhaimi","alternateName":["Haitham DHAIMI","Dhaimi Haitham","DHAIMI Haitham","هيثم الدهيمي","الدهيمي هيثم"],"givenName":"Haitham","familyName":"Dhaimi","url":"https://haithamdhaimiportfolio.netlify.app/","image":"https://haithamdhaimiportfolio.netlify.app/assets/og-fr.png","jobTitle":"Engineering student in AI and digital engineering","email":"mailto:dhaimihaithambusiness@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Casablanca","addressCountry":"MA"},"affiliation":{"@type":"CollegeOrUniversity","name":"SUPTECH-SANTÉ","parentOrganization":{"@type":"CollegeOrUniversity","name":"Université Internationale Bleue"},"address":{"@type":"PostalAddress","addressLocality":"Mohammedia","addressCountry":"MA"}},"alumniOf":{"@type":"HighSchool","name":"Lycée Alexandre"},"knowsAbout":["Intelligence artificielle","Science des données","IA générative","Systèmes multi-agents","Microsoft AutoGen","Microsoft Azure","Santé numérique","Contrôle qualité pharmaceutique","HPLC","Bonnes pratiques de fabrication (BPF/GMP)","Python","FastAPI","Docker","Cloud computing","5G","Traitement d'image médicale","Explicabilité de l'IA (XAI)","IA générative appliquée (Gemini)","React","ESP32"],"memberOf":{"@type":"Organization","name":"AMIIA — Association Marocaine pour l'Innovation en Intelligence Artificielle"},"knowsLanguage":["ar","fr","en"],"sameAs":["https://www.linkedin.com/in/haitham-dhaimi","https://github.com/HaithamSD01"]},{"@type":"WebSite","@id":"https://haithamdhaimiportfolio.netlify.app/#website","url":"https://haithamdhaimiportfolio.netlify.app/","name":"Haitham Dhaimi","inLanguage":["fr","en","ar"],"publisher":{"@id":"https://haithamdhaimiportfolio.netlify.app/#person"}}]}</script>
 </head>
 <body id="top">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -797,10 +800,11 @@ main > section.section:not(#background){content-visibility:auto;contain-intrinsi
     <article class="case case-program" id="huawei" aria-labelledby="huawei-title">
       <p class="program-kicker">International programme</p>
       <div class="case-meta">
-        <p class="case-org" lang="en">Huawei — Seeds for the Future 2025</p>
+        <p class="case-org">Huawei — Seeds for the Future 2025</p>
         <p class="case-sub"><span>Participant representing Morocco</span><span>Dongguan &amp; Shenzhen, China</span><span>August 2025 · 7 days</span></p>
       </div>
       <h3 id="huawei-title" class="case-title">A week at Huawei, on the engineering side</h3>
+      
       <div class="case-grid">
         <div class="case-context"><p>Selected to represent Morocco in Seeds for the Future, Huawei&#39;s flagship programme for young digital talent (Huawei Talent Development Flagship Project).</p></div>
         <div class="case-results">
@@ -821,10 +825,11 @@ main > section.section:not(#background){content-visibility:auto;contain-intrinsi
     <article class="case case-program" id="aimedx" aria-labelledby="aimedx-title">
       <p class="program-kicker">International event</p>
       <div class="case-meta">
-        <p class="case-org" lang="en">AI-MEDX 2026 — AI in Medicine with eXplainability</p>
+        <p class="case-org">AI-MEDX 2026 — AI in Medicine with eXplainability</p>
         <p class="case-sub"><span>Participant, active member of AMIIA</span><span>UM6P, Benguerir</span><span>2 – 4 November 2026</span></p>
       </div>
       <h3 id="aimedx-title" class="case-title">Three days on explainable medical AI</h3>
+      
       <div class="case-grid">
         <div class="case-context"><p>An international summit on AI in medicine and its explainability, hosted by Mohammed VI Polytechnic University. I took part as an active member of AMIIA: the virtual part (CPD certificate, 1 – 4 November), then the in-person event.</p></div>
         <div class="case-results">
@@ -857,6 +862,7 @@ main > section.section:not(#background){content-visibility:auto;contain-intrinsi
         <p class="case-sub"><span>Web developer, team Atlas Cosmos</span><span>Casablanca</span><span>14 – 15 November 2026 · 48 h</span></p>
       </div>
       <h3 id="nasa-title" class="case-title">AeroFlame SI: detecting fire where smoke does not rise</h3>
+      
       <div class="case-grid">
         <div class="case-context"><p>In microgravity, smoke does not rise towards the detector: it follows the cabin airflow. For the &#34;Flame in Freefall&#34; challenge, our team of five designed AeroFlame SI, a sensor that combines flame, smoke and heat, and a web platform that turns those readings into a risk level explained by AI from NASA research.</p></div>
         <div class="case-results">
@@ -872,6 +878,71 @@ main > section.section:not(#background){content-visibility:auto;contain-intrinsi
       <p class="program-links"><a href="https://aeroflame-si.vercel.app" rel="noopener" target="_blank">See the live demo<span class="sr-only"> (opens in a new tab)</span></a><a href="https://github.com/HaithamSD01/AeroFlame-SI" rel="noopener" target="_blank">Source code on GitHub<span class="sr-only"> (opens in a new tab)</span></a></p>
     </article>
 
+    
+    <article class="case case-program" id="caresync" aria-labelledby="caresync-title">
+      <p class="program-kicker">End-of-module project · team of three</p>
+      <div class="case-meta">
+        <p class="case-org">CareSync</p>
+        <p class="case-sub"><span>Full-stack developer</span><span>SUPTECH SANTÉ (UIB)</span><span>October – December 2026</span></p>
+      </div>
+      <h3 id="caresync-title" class="case-title">CareSync: an owner, a deadline and a history for every hospital task</h3>
+      
+      <figure class="program-video">
+        <video controls preload="none" playsinline width="1280" height="720" data-poster="/assets/img/projects/caresync-poster.webp" aria-describedby="caresync-vcap">
+          <source src="/assets/video/caresync-demo.mp4" type="video/mp4">
+        </video>
+        <figcaption id="caresync-vcap">Application demo (1 min 41), in French. Fictitious data; the AI is simulated in this demo.</figcaption>
+      </figure>
+      
+      <div class="case-grid">
+        <div class="case-context"><p>In a hospital, many tasks are not medical: maintenance, orders, schedules, checks. They move from one department to another, and nobody knows who is doing what any more. With Aissa Errahili and Haitam Tedbir, supervised by Prof. Achraf AKKAOUI, we built CareSync, a web application that targets this problem: a patient submits a request and gets a tracking code, the secretary routes it, the department receives the task and moves it along a Kanban board, and the history writes itself.</p></div>
+        <div class="case-results">
+          <ul class="star-list">
+            <li><b>My part:</b> the role-specific dashboard, comments, notifications, history and internal messaging, from the screen to the database; and the AI integration (a MediNOTE draft note that the doctor reviews and approves, agents that prepare the team briefing), carried over from my earlier projects.</li>
+            <li><b>Tech:</b> PHP 8 in an MVC architecture with no framework, prepared statements (PDO); a MySQL database with 22 tables, 15 triggers, 11 views and 3 procedures; 7 roles whose rights the server checks on every request; bcrypt, CSRF token, HttpOnly cookie.</li>
+            <li><b>One design choice:</b> the history is written by a MySQL trigger, so it stays complete even if another application changes the database.</li>
+            <li><b>The lesson:</b> hiding a button does not protect data; the server must decide who sees what. The application was checked against a grid of 98 tests.</li>
+            
+          </ul>
+        </div>
+      </div>
+      <p class="program-proofs"><b>Good to know :</b> coursework project with fictitious data: no hospital uses it · the application organises work; it makes no diagnosis</p>
+      
+    </article>
+
+    
+    <article class="case case-program" id="angioscanner" aria-labelledby="angioscanner-title">
+      <p class="program-kicker">Medical imaging mini-project · pair</p>
+      <div class="case-meta">
+        <p class="case-org" lang="en">MeVisLab 4.2.3</p>
+        <p class="case-sub"><span>Team of two, with Ali RAMI</span><span>SUPTECH SANTÉ (UIB)</span><span>December 2026 · defended on 14 December</span></p>
+      </div>
+      <h3 id="angioscanner-title" class="case-title">CT angiography: isolate the aorta, remove bone and make the vessels readable</h3>
+      
+      <figure class="program-video">
+        <video controls preload="none" playsinline width="1280" height="720" data-poster="/assets/img/projects/angioscanner-poster.webp" aria-describedby="angioscanner-vcap">
+          <source src="/assets/video/angioscanner-demo.mp4" type="video/mp4">
+        </video>
+        <figcaption id="angioscanner-vcap">Demo of the pipeline in MeVisLab (3 min 15), in French, on a public sample CT angiogram.</figcaption>
+      </figure>
+      
+      <div class="case-grid">
+        <div class="case-context"><p>On a CT angiogram, the iodine-filled vessels are hard to read: bone, of similar density, hides them. With Ali RAMI, supervised by Prof. Oussama AMMARI, we built a seven-step pipeline in MeVisLab: windowing, maximum intensity projection (MIP), bone removal, aorta isolation by region growing, axial MIP, 3D rendering and diameter measurement.</p></div>
+        <div class="case-results">
+          <ul class="star-list">
+            <li><b>The method:</b> a threshold alone is not enough, because contrast-filled blood (about 250 to 500 HU) and spongy bone (150 to 300 HU) overlap. We combined a 550 HU threshold, a 5 × 5 × 3 erosion that detaches bone from the vessels, then region growing that keeps only what is connected to the aorta.</li>
+            <li><b>The results:</b> a segmented aorta of 167,634 voxels, about 138.5 mL; a diameter of 16.4 mm on one slice and 48.3 mm on another, a gap consistent with an aneurysm-type dilation, for indication only.</li>
+            <li><b>Threshold sensitivity:</b> at 150 HU the segmentation leaks into bone (591 mL); at 300 HU part of the aorta is lost (62.9 mL). 250 HU is the chosen compromise.</li>
+            <li><b>Deliverables:</b> seven MeVisLab networks, a Python live-demo script, a 14-page report, the defence and the video above.</li>
+            
+          </ul>
+        </div>
+      </div>
+      <p class="program-proofs"><b>Good to know :</b> coursework project · indicative results, with no diagnostic value or clinical use</p>
+      
+    </article>
+
+    
     <ul class="card-grid">
       
       <li class="card">
@@ -930,8 +1001,8 @@ main > section.section:not(#background){content-visibility:auto;contain-intrinsi
     <div class="skill-domains">
       
       <div class="skill-domain">
-        <h3>AI and data <span class="skill-count">7</span></h3>
-        <ul class="chips chips-marked"><li><span class="mk mk-prod" aria-hidden="true"></span><bdi>Python</bdi><span class="sr-only"> (used in Production)</span></li><li><span class="mk mk-prod" aria-hidden="true"></span><bdi>Azure OpenAI (GPT-4o)</bdi><span class="sr-only"> (used in Production)</span></li><li><span class="mk mk-prod" aria-hidden="true"></span><bdi>Microsoft AutoGen</bdi><span class="sr-only"> (used in Production)</span></li><li><span class="mk mk-comp" aria-hidden="true"></span><bdi>Gemini API</bdi><span class="sr-only"> (used in Competition)</span></li><li><span class="mk mk-cours" aria-hidden="true"></span><bdi>Machine learning</bdi><span class="sr-only"> (used in Projects and coursework)</span></li><li><span class="mk mk-cours" aria-hidden="true"></span><bdi>SQL</bdi><span class="sr-only"> (used in Projects and coursework)</span></li><li><span class="mk mk-cours" aria-hidden="true"></span><bdi>Streamlit</bdi><span class="sr-only"> (used in Projects and coursework)</span></li></ul>
+        <h3>AI and data <span class="skill-count">9</span></h3>
+        <ul class="chips chips-marked"><li><span class="mk mk-prod" aria-hidden="true"></span><bdi>Python</bdi><span class="sr-only"> (used in Production)</span></li><li><span class="mk mk-prod" aria-hidden="true"></span><bdi>Azure OpenAI (GPT-4o)</bdi><span class="sr-only"> (used in Production)</span></li><li><span class="mk mk-prod" aria-hidden="true"></span><bdi>Microsoft AutoGen</bdi><span class="sr-only"> (used in Production)</span></li><li><span class="mk mk-comp" aria-hidden="true"></span><bdi>Gemini API</bdi><span class="sr-only"> (used in Competition)</span></li><li><span class="mk mk-cours" aria-hidden="true"></span><bdi>Machine learning</bdi><span class="sr-only"> (used in Projects and coursework)</span></li><li><span class="mk mk-cours" aria-hidden="true"></span><bdi>SQL</bdi><span class="sr-only"> (used in Projects and coursework)</span></li><li><span class="mk mk-cours" aria-hidden="true"></span><bdi>Streamlit</bdi><span class="sr-only"> (used in Projects and coursework)</span></li><li><span class="mk mk-cours" aria-hidden="true"></span><bdi>MeVisLab</bdi><span class="sr-only"> (used in Projects and coursework)</span></li><li><span class="mk mk-cours" aria-hidden="true"></span><bdi>Medical image segmentation</bdi><span class="sr-only"> (used in Projects and coursework)</span></li></ul>
       </div>
       
       <div class="skill-domain">
@@ -940,8 +1011,8 @@ main > section.section:not(#background){content-visibility:auto;contain-intrinsi
       </div>
       
       <div class="skill-domain">
-        <h3>Software development <span class="skill-count">10</span></h3>
-        <ul class="chips chips-marked"><li><span class="mk mk-prod" aria-hidden="true"></span><bdi>FastAPI</bdi><span class="sr-only"> (used in Production)</span></li><li><span class="mk mk-prod" aria-hidden="true"></span><bdi>pytest / pytest-cov</bdi><span class="sr-only"> (used in Production)</span></li><li><span class="mk mk-prod" aria-hidden="true"></span><bdi>Git / GitHub</bdi><span class="sr-only"> (used in Production)</span></li><li><span class="mk mk-prod" aria-hidden="true"></span><bdi>Jira, Agile</bdi><span class="sr-only"> (used in Production)</span></li><li><span class="mk mk-comp" aria-hidden="true"></span><bdi>React</bdi><span class="sr-only"> (used in Competition)</span></li><li><span class="mk mk-comp" aria-hidden="true"></span><bdi>Vite</bdi><span class="sr-only"> (used in Competition)</span></li><li><span class="mk mk-comp" aria-hidden="true"></span><bdi>JavaScript</bdi><span class="sr-only"> (used in Competition)</span></li><li><span class="mk mk-cours" aria-hidden="true"></span><bdi>C</bdi><span class="sr-only"> (used in Projects and coursework)</span></li><li><span class="mk mk-cours" aria-hidden="true"></span><bdi>C++</bdi><span class="sr-only"> (used in Projects and coursework)</span></li><li><span class="mk mk-cours" aria-hidden="true"></span><bdi>MATLAB</bdi><span class="sr-only"> (used in Projects and coursework)</span></li></ul>
+        <h3>Software development <span class="skill-count">12</span></h3>
+        <ul class="chips chips-marked"><li><span class="mk mk-prod" aria-hidden="true"></span><bdi>FastAPI</bdi><span class="sr-only"> (used in Production)</span></li><li><span class="mk mk-prod" aria-hidden="true"></span><bdi>pytest / pytest-cov</bdi><span class="sr-only"> (used in Production)</span></li><li><span class="mk mk-prod" aria-hidden="true"></span><bdi>Git / GitHub</bdi><span class="sr-only"> (used in Production)</span></li><li><span class="mk mk-prod" aria-hidden="true"></span><bdi>Jira, Agile</bdi><span class="sr-only"> (used in Production)</span></li><li><span class="mk mk-comp" aria-hidden="true"></span><bdi>React</bdi><span class="sr-only"> (used in Competition)</span></li><li><span class="mk mk-comp" aria-hidden="true"></span><bdi>Vite</bdi><span class="sr-only"> (used in Competition)</span></li><li><span class="mk mk-comp" aria-hidden="true"></span><bdi>JavaScript</bdi><span class="sr-only"> (used in Competition)</span></li><li><span class="mk mk-cours" aria-hidden="true"></span><bdi>C</bdi><span class="sr-only"> (used in Projects and coursework)</span></li><li><span class="mk mk-cours" aria-hidden="true"></span><bdi>C++</bdi><span class="sr-only"> (used in Projects and coursework)</span></li><li><span class="mk mk-cours" aria-hidden="true"></span><bdi>MATLAB</bdi><span class="sr-only"> (used in Projects and coursework)</span></li><li><span class="mk mk-cours" aria-hidden="true"></span><bdi>PHP (MVC)</bdi><span class="sr-only"> (used in Projects and coursework)</span></li><li><span class="mk mk-cours" aria-hidden="true"></span><bdi>MySQL (triggers, views)</bdi><span class="sr-only"> (used in Projects and coursework)</span></li></ul>
       </div>
       
       <div class="skill-domain">
@@ -1238,11 +1309,11 @@ main > section.section:not(#background){content-visibility:auto;contain-intrinsi
 <footer class="site-footer">
   <div class="wrap footer-row">
     <svg class="brand-logo footer-logo" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><g class="bl-star"><rect x="20" y="20" width="60" height="60"/><rect x="20" y="20" width="60" height="60" transform="rotate(45 50 50)"/></g><path class="bl-h" d="M33 35V65M33 50H49M49 35V65"/><path class="bl-d" d="M49 37.75h6a12.25 12.25 0 0 1 0 24.5h-6"/></svg>
-    <p>© 2026 Haitham Dhaimi. Last updated: 11 December 2026.</p>
+    <p>© 2026 Haitham Dhaimi. Last updated: 26 December 2026.</p>
     <p><a href="https://github.com/HaithamSD01/portfolio" rel="noopener" target="_blank">Site source code<span class="sr-only"> (opens in a new tab)</span></a> <a href="#top">Back to top</a></p>
   </div>
 </footer>
 
-<script src="/assets/main.js?v=bf298d8cfa" defer></script>
+<script src="/assets/main.js?v=d26d58a0bd" defer></script>
 </body>
 </html>

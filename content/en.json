@@ -35,7 +35,7 @@
     "copy_fail": "Couldn't copy, the address is shown next to it.",
     "suggest_dismiss": "Close",
     "details_more": "Read the full case study",
-    "updated": "Last updated: 11 December 2026",
+    "updated": "Last updated: 26 December 2026",
     "source": "Site source code",
     "back_top": "Back to top",
     "new_tab": "(opens in a new tab)",
@@ -317,6 +317,14 @@
           {
             "name": "Streamlit",
             "where": "cours"
+          },
+          {
+            "name": "MeVisLab",
+            "where": "cours"
+          },
+          {
+            "name": "Medical image segmentation",
+            "where": "cours"
           }
         ]
       },
@@ -394,6 +402,14 @@
           },
           {
             "name": "MATLAB",
+            "where": "cours"
+          },
+          {
+            "name": "PHP (MVC)",
+            "where": "cours"
+          },
+          {
+            "name": "MySQL (triggers, views)",
             "where": "cours"
           }
         ]
@@ -841,7 +857,8 @@
         "href": "https://github.com/HaithamSD01/AeroFlame-SI",
         "label": "Source code on GitHub"
       }
-    ]
+    ],
+    "org_en": true
   },
   "gallery": {
     "title": "In pictures",
@@ -991,5 +1008,60 @@
         "href": "#background"
       }
     ]
-  }
+  },
+  "featured_projects": [
+    {
+      "id": "caresync",
+      "kicker": "End-of-module project · team of three",
+      "org": "CareSync",
+      "role": "Full-stack developer",
+      "place": "SUPTECH SANTÉ (UIB)",
+      "dates": "October – December 2026",
+      "title": "CareSync: an owner, a deadline and a history for every hospital task",
+      "video": {
+        "src": "/assets/video/caresync-demo.mp4",
+        "poster": "/assets/img/projects/caresync-poster.webp",
+        "caption": "Application demo (1 min 41), in French. Fictitious data; the AI is simulated in this demo."
+      },
+      "text": "In a hospital, many tasks are not medical: maintenance, orders, schedules, checks. They move from one department to another, and nobody knows who is doing what any more. With Aissa Errahili and Haitam Tedbir, supervised by Prof. Achraf AKKAOUI, we built CareSync, a web application that targets this problem: a patient submits a request and gets a tracking code, the secretary routes it, the department receives the task and moves it along a Kanban board, and the history writes itself.",
+      "points": [
+        "<b>My part:</b> the role-specific dashboard, comments, notifications, history and internal messaging, from the screen to the database; and the AI integration (a MediNOTE draft note that the doctor reviews and approves, agents that prepare the team briefing), carried over from my earlier projects.",
+        "<b>Tech:</b> PHP 8 in an MVC architecture with no framework, prepared statements (PDO); a MySQL database with 22 tables, 15 triggers, 11 views and 3 procedures; 7 roles whose rights the server checks on every request; bcrypt, CSRF token, HttpOnly cookie.",
+        "<b>One design choice:</b> the history is written by a MySQL trigger, so it stays complete even if another application changes the database.",
+        "<b>The lesson:</b> hiding a button does not protect data; the server must decide who sees what. The application was checked against a grid of 98 tests."
+      ],
+      "proofs_label": "Good to know",
+      "proofs": [
+        "coursework project with fictitious data: no hospital uses it",
+        "the application organises work; it makes no diagnosis"
+      ]
+    },
+    {
+      "id": "angioscanner",
+      "kicker": "Medical imaging mini-project · pair",
+      "org": "MeVisLab 4.2.3",
+      "org_en": true,
+      "role": "Team of two, with Ali RAMI",
+      "place": "SUPTECH SANTÉ (UIB)",
+      "dates": "December 2026 · defended on 14 December",
+      "title": "CT angiography: isolate the aorta, remove bone and make the vessels readable",
+      "video": {
+        "src": "/assets/video/angioscanner-demo.mp4",
+        "poster": "/assets/img/projects/angioscanner-poster.webp",
+        "caption": "Demo of the pipeline in MeVisLab (3 min 15), in French, on a public sample CT angiogram."
+      },
+      "text": "On a CT angiogram, the iodine-filled vessels are hard to read: bone, of similar density, hides them. With Ali RAMI, supervised by Prof. Oussama AMMARI, we built a seven-step pipeline in MeVisLab: windowing, maximum intensity projection (MIP), bone removal, aorta isolation by region growing, axial MIP, 3D rendering and diameter measurement.",
+      "points": [
+        "<b>The method:</b> a threshold alone is not enough, because contrast-filled blood (about 250 to 500 HU) and spongy bone (150 to 300 HU) overlap. We combined a 550 HU threshold, a 5 × 5 × 3 erosion that detaches bone from the vessels, then region growing that keeps only what is connected to the aorta.",
+        "<b>The results:</b> a segmented aorta of 167,634 voxels, about 138.5 mL; a diameter of 16.4 mm on one slice and 48.3 mm on another, a gap consistent with an aneurysm-type dilation, for indication only.",
+        "<b>Threshold sensitivity:</b> at 150 HU the segmentation leaks into bone (591 mL); at 300 HU part of the aorta is lost (62.9 mL). 250 HU is the chosen compromise.",
+        "<b>Deliverables:</b> seven MeVisLab networks, a Python live-demo script, a 14-page report, the defence and the video above."
+      ],
+      "proofs_label": "Good to know",
+      "proofs": [
+        "coursework project",
+        "indicative results, with no diagnostic value or clinical use"
+      ]
+    }
+  ]
 }

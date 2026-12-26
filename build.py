@@ -281,6 +281,9 @@ def headers(script_hash, style_hash):
 /assets/img/*
   Cache-Control: public, max-age=2592000
 
+/assets/video/*
+  Cache-Control: public, max-age=2592000
+
 /certificats/*
   Cache-Control: public, max-age=86400
   X-Robots-Tag: noindex
@@ -305,6 +308,10 @@ def build(make_og=False):
     (OUT / "certificats").mkdir(exist_ok=True)
     for f in (SRC / "certificats").glob("*.pdf"):
         shutil.copyfile(f, OUT / "certificats" / f.name)
+    # Vidéos de démonstration des projets (chargées seulement au clic : preload="none")
+    (ASSETS / "video").mkdir(exist_ok=True)
+    for f in (SRC / "assets" / "video").glob("*.mp4"):
+        shutil.copyfile(f, ASSETS / "video" / f.name)
     for f in (SRC / "assets" / "img").rglob("*.webp"):
         target = ASSETS / "img" / f.relative_to(SRC / "assets" / "img")
         target.parent.mkdir(parents=True, exist_ok=True)

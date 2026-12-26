@@ -35,7 +35,7 @@
     "copy_fail": "Copie impossible, l'adresse est affichée à côté.",
     "suggest_dismiss": "Fermer",
     "details_more": "Lire l'étude de cas complète",
-    "updated": "Dernière mise à jour : 11 décembre 2026",
+    "updated": "Dernière mise à jour : 26 décembre 2026",
     "source": "Code source du site",
     "back_top": "Revenir en haut",
     "new_tab": "(nouvel onglet)",
@@ -317,6 +317,14 @@
           {
             "name": "Streamlit",
             "where": "cours"
+          },
+          {
+            "name": "MeVisLab",
+            "where": "cours"
+          },
+          {
+            "name": "Segmentation d'images médicales",
+            "where": "cours"
           }
         ]
       },
@@ -394,6 +402,14 @@
           },
           {
             "name": "MATLAB",
+            "where": "cours"
+          },
+          {
+            "name": "PHP (MVC)",
+            "where": "cours"
+          },
+          {
+            "name": "MySQL (déclencheurs, vues)",
             "where": "cours"
           }
         ]
@@ -841,7 +857,8 @@
         "href": "https://github.com/HaithamSD01/AeroFlame-SI",
         "label": "Code source sur GitHub"
       }
-    ]
+    ],
+    "org_en": true
   },
   "gallery": {
     "title": "En images",
@@ -991,5 +1008,60 @@
         "href": "#background"
       }
     ]
-  }
+  },
+  "featured_projects": [
+    {
+      "id": "caresync",
+      "kicker": "Projet de fin de module · équipe de trois",
+      "org": "CareSync",
+      "role": "Développeur full-stack",
+      "place": "SUPTECH SANTÉ (UIB)",
+      "dates": "Octobre – décembre 2026",
+      "title": "CareSync : un responsable, une échéance et un historique pour chaque tâche hospitalière",
+      "video": {
+        "src": "/assets/video/caresync-demo.mp4",
+        "poster": "/assets/img/projects/caresync-poster.webp",
+        "caption": "Démonstration de l'application (1 min 41). Données fictives ; l'IA est simulée dans cette démonstration."
+      },
+      "text": "Dans un hôpital, beaucoup de tâches ne sont pas médicales : maintenance, commandes, plannings, contrôles. Elles passent d'un service à l'autre, et l'on ne sait plus qui fait quoi. Avec Aissa Errahili et Haitam Tedbir, sous l'encadrement du Pr. Achraf AKKAOUI, nous avons créé CareSync, une application web qui cible ce problème : une patiente dépose une demande et reçoit un code de suivi, la secrétaire l'oriente, le service reçoit la tâche et la fait avancer dans un Kanban, et l'historique s'écrit tout seul.",
+      "points": [
+        "<b>Ma partie :</b> le tableau de bord adapté à chaque rôle, les commentaires, les notifications, l'historique et la messagerie interne, de l'écran à la base de données ; et l'intégration de l'IA (brouillon de note MediNOTE que le médecin relit et valide, agents qui préparent le point d'équipe), reprise de mes projets précédents.",
+        "<b>Technique :</b> PHP 8 en architecture MVC sans framework, requêtes préparées (PDO) ; base MySQL de 22 tables, 15 déclencheurs, 11 vues et 3 procédures ; 7 rôles dont les droits sont vérifiés par le serveur à chaque requête ; bcrypt, jeton CSRF, cookie HttpOnly.",
+        "<b>Un choix technique :</b> l'historique est écrit par un déclencheur MySQL. Il reste complet même si une autre application modifie la base.",
+        "<b>La leçon :</b> cacher un bouton ne protège pas une donnée ; c'est au serveur de décider qui voit quoi. L'application a été vérifiée avec une grille de 98 tests."
+      ],
+      "proofs_label": "À savoir",
+      "proofs": [
+        "projet pédagogique, données fictives : aucun hôpital ne l'utilise",
+        "l'application organise le travail, elle ne pose aucun diagnostic"
+      ]
+    },
+    {
+      "id": "angioscanner",
+      "kicker": "Mini-projet d'imagerie médicale · binôme",
+      "org": "MeVisLab 4.2.3",
+      "org_en": true,
+      "role": "Équipe de deux, avec Ali RAMI",
+      "place": "SUPTECH SANTÉ (UIB)",
+      "dates": "Décembre 2026 · soutenu le 14 décembre",
+      "title": "Angioscanner : isoler l'aorte, retirer l'os et rendre les vaisseaux lisibles",
+      "video": {
+        "src": "/assets/video/angioscanner-demo.mp4",
+        "poster": "/assets/img/projects/angioscanner-poster.webp",
+        "caption": "Démonstration du programme dans MeVisLab (3 min 15), sur un angioscanner d'exemple public."
+      },
+      "text": "Sur un angioscanner, les vaisseaux injectés à l'iode sont difficiles à lire : l'os, de densité proche, les masque. Avec Ali RAMI, sous l'encadrement du Prof. Oussama AMMARI, nous avons construit dans MeVisLab une chaîne de traitement en sept étapes : fenêtrage, projection d'intensité maximale (MIP), retrait de l'os, isolement de l'aorte par croissance de région, MIP axial, rendu 3D et mesure du diamètre.",
+      "points": [
+        "<b>La méthode :</b> un seuil seul ne suffit pas, car le sang injecté (environ 250 à 500 HU) et l'os spongieux (150 à 300 HU) se chevauchent. Nous avons combiné un seuil à 550 HU, une érosion 5 × 5 × 3 qui détache l'os des vaisseaux, puis une croissance de région qui ne garde que ce qui est relié à l'aorte.",
+        "<b>Les résultats :</b> une aorte segmentée de 167 634 voxels, soit environ 138,5 mL ; un diamètre de 16,4 mm sur une coupe et de 48,3 mm sur une autre, un écart compatible avec une dilatation de type anévrisme, à titre indicatif seulement.",
+        "<b>La sensibilité du seuil :</b> à 150 HU, la segmentation fuit dans l'os (591 mL) ; à 300 HU, une partie de l'aorte est perdue (62,9 mL). Le seuil de 250 HU est le compromis retenu.",
+        "<b>Les livrables :</b> sept réseaux MeVisLab, un script Python de démonstration en direct, un compte rendu de 14 pages, la soutenance et la vidéo ci-dessus."
+      ],
+      "proofs_label": "À savoir",
+      "proofs": [
+        "projet pédagogique",
+        "résultats indicatifs, sans valeur diagnostique ni usage clinique"
+      ]
+    }
+  ]
 }
