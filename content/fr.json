@@ -1034,6 +1034,12 @@
       "proofs": [
         "projet pédagogique, données fictives : aucun hôpital ne l'utilise",
         "l'application organise le travail, elle ne pose aucun diagnostic"
+      ],
+      "links": [
+        {
+          "href": "https://github.com/haitamtedbir-code/CareSync",
+          "label": "Code source sur GitHub"
+        }
       ]
     },
     {
