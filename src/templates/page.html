@@ -8,7 +8,7 @@
       <h3 id="{{ pg.id }}-title" class="case-title">{{ pg.title }}</h3>
       {% if pg.video is defined %}
       <figure class="program-video">
-        <video controls preload="none" playsinline width="1280" height="720" data-poster="{{ pg.video.poster }}" aria-describedby="{{ pg.id }}-vcap">
+        <video data-gc="video-{{ pg.id }}" controls preload="none" playsinline width="1280" height="720" data-poster="{{ pg.video.poster }}" aria-describedby="{{ pg.id }}-vcap">
           <source src="{{ pg.video.src }}" type="video/mp4">
         </video>
         <figcaption id="{{ pg.id }}-vcap">{{ pg.video.caption }}</figcaption>
@@ -24,7 +24,7 @@
         </div>
       </div>
       <p class="program-proofs"><b>{{ pg.proofs_label }} :</b> {{ pg.proofs | join(' · ') }}</p>
-      {% if pg.links is defined %}<p class="program-links">{% for l in pg.links %}<a href="{{ l.href }}" rel="noopener" target="_blank">{{ l.label }}<span class="sr-only"> {{ new_tab }}</span></a>{% endfor %}</p>{% endif %}
+      {% if pg.links is defined %}<p class="program-links">{% for l in pg.links %}<a href="{{ l.href }}" rel="noopener" target="_blank" data-goatcounter-click="lien-{{ pg.id }}-{{ loop.index }}" data-goatcounter-title="{{ l.label }}">{{ l.label }}<span class="sr-only"> {{ new_tab }}</span></a>{% endfor %}</p>{% endif %}
     </article>
 {% endmacro -%}
 <!DOCTYPE html>
@@ -140,17 +140,17 @@
       <p class="hero-lead">{{ c.hero.lead | safe }}</p>
       <p class="hero-avail"><span class="dot" aria-hidden="true"></span>{{ c.hero.availability }}</p>
       <div class="hero-actions">
-        <a class="btn btn-primary" href="{{ cv_main }}" download>
+        <a class="btn btn-primary" href="{{ cv_main }}" download data-goatcounter-click="cv-{{ c.lang }}-principal" data-goatcounter-title="CV principal ({{ c.lang }})">
           <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0 0l-4.5-4.5M12 15l4.5-4.5M4 19.5h16"/></svg>
           {{ c.ui.cv_main }}
         </a>
         <a class="btn btn-ghost" href="#experience">{{ c.ui.see_work }}</a>
       </div>
       <p class="hero-links">
-        <a href="{{ cv_other }}" download hreflang="{{ cv_other_lang }}">{{ c.ui.cv_other }}</a>
-        <a href="{{ cv_short }}" download>{{ c.ui.cv_short }}</a>
-        <a href="{{ site.linkedin }}" rel="me noopener" target="_blank">LinkedIn<span class="sr-only"> {{ c.ui.new_tab }}</span></a>
-        <a href="{{ site.github }}" rel="me noopener" target="_blank">GitHub<span class="sr-only"> {{ c.ui.new_tab }}</span></a>
+        <a href="{{ cv_other }}" download hreflang="{{ cv_other_lang }}" data-goatcounter-click="cv-{{ c.lang }}-autre-langue" data-goatcounter-title="CV autre langue">{{ c.ui.cv_other }}</a>
+        <a href="{{ cv_short }}" download data-goatcounter-click="cv-{{ c.lang }}-1-page" data-goatcounter-title="CV 1 page">{{ c.ui.cv_short }}</a>
+        <a href="{{ site.linkedin }}" rel="me noopener" target="_blank" data-goatcounter-click="lien-linkedin">LinkedIn<span class="sr-only"> {{ c.ui.new_tab }}</span></a>
+        <a href="{{ site.github }}" rel="me noopener" target="_blank" data-goatcounter-click="lien-github">GitHub<span class="sr-only"> {{ c.ui.new_tab }}</span></a>
       </p>
     </div>
     <figure class="hero-photo">
@@ -431,8 +431,8 @@
       </header>
       <dl class="contact-list">
         <div><dt>{{ c.contact.email_label }}</dt><dd><a href="mailto:{{ site.email }}" dir="ltr">{{ site.email }}</a> <button type="button" class="copy-btn" data-copy="{{ site.email }}" data-ok="{{ c.ui.copied }}" data-fail="{{ c.ui.copy_fail }}" hidden>{{ c.ui.copy_email }}</button></dd></div>
-        <div><dt>{{ c.contact.linkedin_label }}</dt><dd><a href="{{ site.linkedin }}" rel="me noopener" target="_blank" dir="ltr">{{ site.linkedin_short }}<span class="sr-only"> {{ c.ui.new_tab }}</span></a></dd></div>
-        <div><dt>{{ c.contact.github_label }}</dt><dd><a href="{{ site.github }}" rel="me noopener" target="_blank" dir="ltr">{{ site.github_short }}<span class="sr-only"> {{ c.ui.new_tab }}</span></a></dd></div>
+        <div><dt>{{ c.contact.linkedin_label }}</dt><dd><a href="{{ site.linkedin }}" rel="me noopener" target="_blank" dir="ltr" data-goatcounter-click="lien-linkedin">{{ site.linkedin_short }}<span class="sr-only"> {{ c.ui.new_tab }}</span></a></dd></div>
+        <div><dt>{{ c.contact.github_label }}</dt><dd><a href="{{ site.github }}" rel="me noopener" target="_blank" dir="ltr" data-goatcounter-click="lien-github">{{ site.github_short }}<span class="sr-only"> {{ c.ui.new_tab }}</span></a></dd></div>
         <div><dt>{{ c.contact.location_label }}</dt><dd>{{ c.contact.location }}</dd></div>
       </dl>
       <p class="copy-status" role="status" aria-live="polite"></p>
@@ -468,5 +468,6 @@
 </footer>
 
 <script src="/assets/main.js?v={{ js_v }}" defer></script>
+<script data-goatcounter="{{ site.goatcounter }}" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>

@@ -184,3 +184,18 @@
   }, { rootMargin: '600px 0px' });
   vids.forEach(function (v) { io.observe(v); });
 })();
+
+/* Statistiques (GoatCounter, sans cookies) : compte la première lecture de chaque vidéo
+   et l'envoi du formulaire de contact. Rien n'est envoyé si le script est bloqué. */
+(function () {
+  function track(path, title) {
+    if (window.goatcounter && window.goatcounter.count) {
+      window.goatcounter.count({ path: path, title: title || path, event: true });
+    }
+  }
+  document.querySelectorAll('video[data-gc]').forEach(function (v) {
+    v.addEventListener('play', function () { track(v.getAttribute('data-gc')); }, { once: true });
+  });
+  var form = document.getElementById('contact-form');
+  if (form) form.addEventListener('submit', function () { track('formulaire-contact-' + document.documentElement.lang); });
+})();

@@ -256,8 +256,10 @@ def sitemap(site):
 def headers(script_hash, style_hash):
     csp = (
         "default-src 'self'; "
-        f"script-src 'self' 'sha256-{script_hash}'; "
-        f"style-src 'self' 'sha256-{style_hash}'; img-src 'self' data:; font-src 'self'; connect-src 'self'; "
+        # GoatCounter (statistiques de visite sans cookies) : script sur gc.zgo.at, envoi des visites au compte
+        f"script-src 'self' 'sha256-{script_hash}' https://gc.zgo.at; "
+        f"style-src 'self' 'sha256-{style_hash}'; img-src 'self' data: https://haithamdhaimi.goatcounter.com; font-src 'self'; "
+        "connect-src 'self' https://haithamdhaimi.goatcounter.com; "
         "object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; "
         "upgrade-insecure-requests"
     )
